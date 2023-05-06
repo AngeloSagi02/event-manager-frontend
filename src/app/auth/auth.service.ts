@@ -1,13 +1,14 @@
 import { Injectable } from '@angular/core';
 import {HttpClient} from "@angular/common/http";
-
 @Injectable({
   providedIn: 'root'
 })
-export class MongoDBService {
+
+export class AuthService {
+  urlLogin = "http://localhost:8080/login"
   constructor(private http: HttpClient) { }
 
-  insertUser(url: string, body:any){
-    return this.http.post(url,body)
+  signIn(body: {}){
+    return this.http.post(this.urlLogin, body)
   }
 }
