@@ -21,6 +21,9 @@ import { CategorieFormatoComponent } from './Evento/categorie-formato/categorie-
 import { RecensioneComponent } from './Evento/recensione/recensione.component';
 import { MappaLocationComponent } from './Evento/mappa-location/mappa-location.component';
 import { BigliettiComponent } from './Evento/biglietti/biglietti.component';
+import { MenuComponent } from './header/menu/menu.component';
+import {MatDatepickerModule} from "@angular/material/datepicker";
+import {MatNativeDateModule} from "@angular/material/core";
 
 @NgModule({
   declarations: [
@@ -35,6 +38,7 @@ import { BigliettiComponent } from './Evento/biglietti/biglietti.component';
     RecensioneComponent,
     MappaLocationComponent,
     BigliettiComponent,
+    MenuComponent,
   ],
   imports: [
     BrowserModule,
@@ -46,7 +50,9 @@ import { BigliettiComponent } from './Evento/biglietti/biglietti.component';
     FormsModule,
     MatButtonModule,
     MatExpansionModule,
-    MatSelectModule
+    MatSelectModule,
+    MatDatepickerModule,
+      MatDatepickerModule, MatNativeDateModule
   ],
   providers: [],
   bootstrap: [AppComponent]

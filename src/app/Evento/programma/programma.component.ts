@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import {Component, ViewChild} from '@angular/core';
+import {MatDatepicker} from "@angular/material/datepicker";
 
 @Component({
   selector: 'app-programma',
@@ -6,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrls: ['./programma.component.css']
 })
 export class ProgrammaComponent {
-
+  @ViewChild(MatDatepicker) datepicker!: MatDatepicker<Date>;
 }
