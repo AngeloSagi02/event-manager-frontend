@@ -7,11 +7,13 @@ import {HttpClientModule} from "@angular/common/http";
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import {MatTableModule} from "@angular/material/table";
 import { TableComponent } from './test/table/table.component';
+import { CreaEventoComponent } from './Evento/CreaEvento/crea-evento/crea-evento.component';
 
 @NgModule({
   declarations: [
     AppComponent,
-    TableComponent
+    TableComponent,
+    CreaEventoComponent
   ],
   imports: [
     BrowserModule,
