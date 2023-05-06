@@ -6,19 +6,47 @@ import { AppComponent } from './app.component';
 import {HttpClientModule} from "@angular/common/http";
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import {MatTableModule} from "@angular/material/table";
-import { TableComponent } from './test/table/table.component';
+import {CreaEventoComponent} from "./Evento/CreaEvento/crea-evento/crea-evento.component";
+import { LoginComponent } from './components/login/login.component';
+import { RegisterComponent } from './components/register/register.component';
+import { DashboardComponent } from './components/dashboard/dashboard.component';
+import {MatButtonModule} from "@angular/material/button";
+import {FormsModule} from "@angular/forms";
+import {MatInputModule} from "@angular/material/input";
+import {MatExpansionModule} from "@angular/material/expansion";
+import {MatSelectModule} from "@angular/material/select";
+import { ProgrammaComponent } from './Evento/programma/programma.component';
+import { ParcheggiComponent } from './Evento/parcheggi/parcheggi.component';
+import { CategorieFormatoComponent } from './Evento/categorie-formato/categorie-formato.component';
+import { RecensioneComponent } from './Evento/recensione/recensione.component';
+import { MappaLocationComponent } from './Evento/mappa-location/mappa-location.component';
+import { BigliettiComponent } from './Evento/biglietti/biglietti.component';
 
 @NgModule({
   declarations: [
     AppComponent,
-    TableComponent
+    CreaEventoComponent,
+    LoginComponent,
+    RegisterComponent,
+    DashboardComponent,
+    ProgrammaComponent,
+    ParcheggiComponent,
+    CategorieFormatoComponent,
+    RecensioneComponent,
+    MappaLocationComponent,
+    BigliettiComponent,
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,
     HttpClientModule,
     BrowserAnimationsModule,
-    MatTableModule
+    MatTableModule,
+    MatInputModule,
+    FormsModule,
+    MatButtonModule,
+    MatExpansionModule,
+    MatSelectModule
   ],
   providers: [],
   bootstrap: [AppComponent]
