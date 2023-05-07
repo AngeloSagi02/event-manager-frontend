@@ -4,22 +4,54 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="creazione dei vari moduli">
-      <change afterPath="$PROJECT_DIR$/src/app/footer/menu/menu.component.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/footer/menu/menu.component.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/footer/menu/menu.component.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/footer/menu/menu.component.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/header/menu/menu.component.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/header/menu/menu.component.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/header/menu/menu.component.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/header/menu/menu.component.ts" afterDir="false" />
+    <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="modulo programma">
+      <change afterPath="$PROJECT_DIR$/src/app/components/login-register/login-register.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/components/login-register/login-register.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/components/login-register/login-register.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/services/http-rest.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/services/http-rest.service.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/Evento/programma/programma.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Evento/programma/programma.component.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/Evento/programma/programma.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Evento/programma/programma.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/CreaEvento/crea-evento/crea-evento.component.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/components/login-register/login-register.component.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/CreaEvento/crea-evento/crea-evento.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/CreaEvento/crea-evento/crea-evento.component.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/CreaEvento/crea-evento/crea-evento.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/biglietti/biglietti.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/biglietti/biglietti.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/biglietti/biglietti.component.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/biglietti/biglietti.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/categorie-formato/categorie-formato.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/categorie-formato/categorie-formato.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/categorie-formato/categorie-formato.component.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/categorie-formato/categorie-formato.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/mappa-location/mappa-location.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/mappa-location/mappa-location.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/mappa-location/mappa-location.component.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/mappa-location/mappa-location.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/parcheggi/parcheggi.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/parcheggi/parcheggi.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/parcheggi/parcheggi.component.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/parcheggi/parcheggi.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/programma/programma.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/programma/programma.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/programma/programma.component.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/programma/programma.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/recensione/recensione.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/recensione/recensione.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/recensione/recensione.component.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Evento/recensione/recensione.component.ts" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/app.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.component.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/app.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.module.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/components/login/login.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/components/login/login.component.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/components/login/login.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/components/login/login.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/footer/menu/menu.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/footer/menu/menu.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/footer/menu/menu.component.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/footer/menu/menu.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/header/menu/menu.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/header/menu/menu.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/header/menu/menu.component.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/header/menu/menu.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -70,6 +102,11 @@
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/app/components" />
+    </key>
+  </component>
   <component name="RunManager" selected="npm.Angular CLI Server">
     <configuration name="Angular Application" type="JavascriptDebugType" uri="http://localhost:4200">
       <method v="2" />
@@ -125,7 +162,14 @@
       <option name="project" value="LOCAL" />
       <updated>1683375600526</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="modulo programma">
+      <created>1683376583764</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1683376583764</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -146,6 +190,30 @@
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
     <MESSAGE value="creazione del modulo eventi" />
     <MESSAGE value="creazione dei vari moduli" />
-    <option name="LAST_COMMIT_MESSAGE" value="creazione dei vari moduli" />
+    <MESSAGE value="modulo programma" />
+    <option name="LAST_COMMIT_MESSAGE" value="modulo programma" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/src/app/components/login/login.component.ts</url>
+          <line>14</line>
+          <properties lambdaOrdinal="-1" />
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/src/app/services/http-rest.service.ts</url>
+          <line>31</line>
+          <properties lambdaOrdinal="-1" />
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+    <watches-manager>
+      <configuration name="js.build_tools.npm">
+        <watch expression="username" />
+      </configuration>
+    </watches-manager>
   </component>
 </project>

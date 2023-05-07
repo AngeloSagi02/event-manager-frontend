@@ -1,4 +1,4 @@
-<h1>LOGIN</h1>
+
 
 <form #loginform="ngForm" (ngSubmit)="onSubmit(loginform)">
     <mat-form-field appearance="fill">
@@ -10,5 +10,7 @@
         <input matInput type="password" name="password" required password ngModel>
     </mat-form-field>
 
-    <button mat-raised-button color="primary" type="submit" [disabled]="!loginform.valid">Login</button>
-</form>
+    <button mat-raised-button color="primary" type="submit"
+
+    >Login</button>
+</form>  <!--[disabled]="!loginform.valid"-->
