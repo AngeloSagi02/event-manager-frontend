@@ -25,7 +25,10 @@ export class HttpRestService {
 
   get(endpoint: string) {
     this.getAuthentication();
+    console.log(`${this.url}/${endpoint}`);
+    console.log(this.username,this.password);
     return this.http.get(`${this.url}/${endpoint}`, this.authHeader());
+
 
   }
 

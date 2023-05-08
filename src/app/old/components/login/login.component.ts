@@ -23,7 +23,9 @@ export class LoginComponent{
       //  })
 
 
-        console.info(this.httpService.get("admin/Users").subscribe());
+        (this.httpService.get("admin/users").subscribe(data =>{
+            console.log(data);
+        }));
 
     }
 }
