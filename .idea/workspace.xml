@@ -5,17 +5,58 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="auth">
-      <change afterPath="$PROJECT_DIR$/src/app/Access/login-page/login-page.component.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/Access/login-page/login-page.component.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/Access/login-page/login-page.component.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/Access/login-page/login-page.component.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/Access/login/login.component.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/Access/login/login.component.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/Access/login/login.component.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/Access/login/login.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/delete-button/delete-button.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/delete-button/delete-button.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/delete-button/delete-button.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/delete-button/delete-button.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/get-button/get-button.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/get-button/get-button.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/get-button/get-button.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/get-button/get-button.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/push-button/push-button.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/push-button/push-button.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/push-button/push-button.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/push-button/push-button.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/put-button/put-button.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/put-button/put-button.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/put-button/put-button.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/put-button/put-button.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/test/delete-button-testing/delete-button-testing.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/test/delete-button-testing/delete-button-testing.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/test/delete-button-testing/delete-button-testing.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/test/delete-button-testing/delete-button-testing.component.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/app-routing.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app-routing.module.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/app.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.component.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/app.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.module.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/auth/auth.service.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/auth/auth.service.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/components/dashboard/dashboard.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/components/dashboard/dashboard.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/components/dashboard/dashboard.component.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/components/dashboard/dashboard.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/components/login-register/login-register.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/components/login-register/login-register.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/components/login-register/login-register.component.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/components/login-register/login-register.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/components/login/login.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/components/login/login.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/components/login/login.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/components/register/register.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/components/register/register.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/components/register/register.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/services/http-rest.service.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/services/http-rest.service.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/test/test-component/test-component.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/test/test-component/test-component.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/test/test-component/test-component.component.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/test/test-component/test-component.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/test/test-con-id-component/test-con-id-component.component.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/test/test-con-id-component/test-con-id-component.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/test/test-con-id-component/test-con-id-component.component.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/old/test/test-con-id-component/test-con-id-component.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/test/test-module.module.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,7 +86,7 @@
   <component name="GithubPullRequestsUISettings">
     <option name="selectedUrlAndAccountId">
       <UrlAndAccount>
-        <option name="accountId" value="c6b46a64-d56d-44fc-b96e-1b5531ce9690" />
+        <option name="accountId" value="962de7ff-7a62-438e-b9f4-c1cfce3915b7" />
         <option name="url" value="https://github.com/PasqualeMaggio/EventiFrontEnd.git" />
       </UrlAndAccount>
     </option>
@@ -134,7 +175,13 @@
       <workItem from="1684052922542" duration="744000" />
       <workItem from="1684098087729" duration="915000" />
       <workItem from="1684100867110" duration="1329000" />
-      <workItem from="1684137437095" duration="1827000" />
+      <workItem from="1684137437095" duration="2738000" />
+      <workItem from="1684167061879" duration="5357000" />
+      <workItem from="1684318133670" duration="4327000" />
+      <workItem from="1684361847199" duration="72000" />
+      <workItem from="1684418542059" duration="599000" />
+      <workItem from="1684493731534" duration="1796000" />
+      <workItem from="1684516182100" duration="4702000" />
     </task>
     <task id="LOCAL-00001" summary="creazione del modulo eventi">
       <created>1683367203652</created>
@@ -164,7 +211,21 @@
       <option name="project" value="LOCAL" />
       <updated>1683455275753</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="auth">
+      <created>1684139572193</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1684139572193</updated>
+    </task>
+    <task id="LOCAL-00006" summary="auth">
+      <created>1684318225920</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1684318225920</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
