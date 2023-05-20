@@ -11,6 +11,8 @@ import {MatSelectModule} from "@angular/material/select";
 import {MatButtonModule} from "@angular/material/button";
 import {LoginPageComponent} from "./Access/login-page/login-page.component";
 import {LoginComponent} from "./Access/login/login.component";
+import {MatGridListModule} from "@angular/material/grid-list";
+import {MatIconModule} from '@angular/material/icon';
 
 @NgModule({
   declarations: [
@@ -19,16 +21,18 @@ import {LoginComponent} from "./Access/login/login.component";
     LoginComponent,
     LoginComponent,
   ],
-  imports: [
-    BrowserModule,
-    BrowserAnimationsModule,
-    MatExpansionModule,
-    MatInputModule,
-    ReactiveFormsModule,
-    MatOptionModule,
-    MatSelectModule,
-    MatButtonModule
-  ],
+    imports: [
+        BrowserModule,
+        MatIconModule,
+        BrowserAnimationsModule,
+        MatExpansionModule,
+        MatInputModule,
+        ReactiveFormsModule,
+        MatOptionModule,
+        MatSelectModule,
+        MatButtonModule,
+        MatGridListModule
+    ],
   providers: [],
   bootstrap: [AppComponent]
 })
