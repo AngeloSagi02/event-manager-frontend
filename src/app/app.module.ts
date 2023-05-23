@@ -13,6 +13,8 @@ import {LoginPageComponent} from "./Access/login-page/login-page.component";
 import {LoginComponent} from "./Access/login/login.component";
 import {MatGridListModule} from "@angular/material/grid-list";
 import {MatIconModule} from '@angular/material/icon';
+import { RegistrationComponent } from './Access/registration/registration.component';
+import {MatCheckboxModule} from "@angular/material/checkbox";
 
 @NgModule({
   declarations: [
@@ -20,6 +22,7 @@ import {MatIconModule} from '@angular/material/icon';
     LoginPageComponent,
     LoginComponent,
     LoginComponent,
+    RegistrationComponent,
   ],
     imports: [
         BrowserModule,
@@ -31,7 +34,8 @@ import {MatIconModule} from '@angular/material/icon';
         MatOptionModule,
         MatSelectModule,
         MatButtonModule,
-        MatGridListModule
+        MatGridListModule,
+        MatCheckboxModule
     ],
   providers: [],
   bootstrap: [AppComponent]
