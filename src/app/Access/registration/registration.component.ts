@@ -1,4 +1,5 @@
 import {Component, ElementRef} from '@angular/core';
+import {FormGroup} from "@angular/forms";
 
 @Component({
   selector: 'app-registration',
@@ -8,8 +9,10 @@ import {Component, ElementRef} from '@angular/core';
 export class RegistrationComponent {
 
   constructor(private elementRef: ElementRef) {}  //BACKGROUND COLOR
+  formRegistrazione: FormGroup | undefined;
   ngAfterViewInit() {
     this.elementRef.nativeElement.ownerDocument
         .body.style.backgroundColor = '#4EC353';
   }
+
 }

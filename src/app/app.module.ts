@@ -5,7 +5,7 @@ import { AppComponent } from './app.component';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import {MatExpansionModule} from "@angular/material/expansion";
 import {MatInputModule} from "@angular/material/input";
-import {ReactiveFormsModule} from "@angular/forms";
+import {FormsModule, ReactiveFormsModule} from "@angular/forms";
 import {MatOptionModule} from "@angular/material/core";
 import {MatSelectModule} from "@angular/material/select";
 import {MatButtonModule} from "@angular/material/button";
@@ -47,7 +47,8 @@ import {DeleteButtonTestingComponent} from "./test/delete-button-testing/delete-
         MatGridListModule,
         MatCheckboxModule,
         RouterOutlet,
-        AppRoutingModule
+        AppRoutingModule,
+        FormsModule
     ],
   providers: [
       {
