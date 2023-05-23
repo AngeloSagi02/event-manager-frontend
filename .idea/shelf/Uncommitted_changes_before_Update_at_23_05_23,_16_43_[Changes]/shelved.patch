@@ -1,0 +1,272 @@
+Index: src/app/app-routing.module.ts
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>import { NgModule } from '@angular/core';\nimport { RouterModule, Routes } from '@angular/router';\nimport {DeleteButtonTestingComponent} from \"./test/delete-button-testing/delete-button-testing.component\";\n\nconst routes: Routes = [\n // {path: \"login\", component: LoginComponent},\n // {path: \"register\", component: RegisterComponent},\n  {path: \"deleteComponent\", component: DeleteButtonTestingComponent}\n];\n\n@NgModule({\n  imports: [RouterModule.forRoot(routes)],\n  exports: [RouterModule]\n})\nexport class AppRoutingModule { }\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/app/app-routing.module.ts b/src/app/app-routing.module.ts
+--- a/src/app/app-routing.module.ts	(revision bc18115a29b3f7ea15969ee37ca7f950c1475a9f)
++++ b/src/app/app-routing.module.ts	(date 1684852786104)
+@@ -1,11 +1,13 @@
+ import { NgModule } from '@angular/core';
+ import { RouterModule, Routes } from '@angular/router';
+ import {DeleteButtonTestingComponent} from "./test/delete-button-testing/delete-button-testing.component";
++import {DashboardUtentiComponent} from "./dashboard-utenti/dashboard-utenti.component";
+ 
+ const routes: Routes = [
+  // {path: "login", component: LoginComponent},
+  // {path: "register", component: RegisterComponent},
+-  {path: "deleteComponent", component: DeleteButtonTestingComponent}
++  {path: "deleteComponent", component: DeleteButtonTestingComponent},
++  {path: "dashboardUtenti", component: DashboardUtentiComponent}
+ ];
+ 
+ @NgModule({
+Index: src/app/app.module.ts
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>import { NgModule } from '@angular/core';\nimport { BrowserModule } from '@angular/platform-browser';\n\nimport { AppComponent } from './app.component';\nimport { BrowserAnimationsModule } from '@angular/platform-browser/animations';\nimport {MatExpansionModule} from \"@angular/material/expansion\";\nimport {MatInputModule} from \"@angular/material/input\";\nimport {ReactiveFormsModule} from \"@angular/forms\";\nimport {MatOptionModule} from \"@angular/material/core\";\nimport {MatSelectModule} from \"@angular/material/select\";\nimport {MatButtonModule} from \"@angular/material/button\";\nimport {LoginPageComponent} from \"./Access/login-page/login-page.component\";\nimport {LoginComponent} from \"./Access/login/login.component\";\nimport {MatGridListModule} from \"@angular/material/grid-list\";\nimport {MatIconModule} from '@angular/material/icon';\n\n@NgModule({\n  declarations: [\n    AppComponent,\n    LoginPageComponent,\n    LoginComponent,\n    LoginComponent,\n  ],\n    imports: [\n        BrowserModule,\n        MatIconModule,\n        BrowserAnimationsModule,\n        MatExpansionModule,\n        MatInputModule,\n        ReactiveFormsModule,\n        MatOptionModule,\n        MatSelectModule,\n        MatButtonModule,\n        MatGridListModule\n    ],\n  providers: [],\n  bootstrap: [AppComponent]\n})\nexport class AppModule { }\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/app/app.module.ts b/src/app/app.module.ts
+--- a/src/app/app.module.ts	(revision bc18115a29b3f7ea15969ee37ca7f950c1475a9f)
++++ b/src/app/app.module.ts	(date 1684852719750)
+@@ -13,6 +13,9 @@
+ import {LoginComponent} from "./Access/login/login.component";
+ import {MatGridListModule} from "@angular/material/grid-list";
+ import {MatIconModule} from '@angular/material/icon';
++import {RouterOutlet} from "@angular/router";
++import { DashBoardUtentiComponent } from './basicComponent/dash-board-utenti/dash-board-utenti.component';
++import { DashboardUtentiComponent } from './dashboard-utenti/dashboard-utenti.component';
+ 
+ @NgModule({
+   declarations: [
+@@ -20,6 +23,8 @@
+     LoginPageComponent,
+     LoginComponent,
+     LoginComponent,
++    DashBoardUtentiComponent,
++    DashboardUtentiComponent,
+   ],
+     imports: [
+         BrowserModule,
+@@ -31,7 +36,8 @@
+         MatOptionModule,
+         MatSelectModule,
+         MatButtonModule,
+-        MatGridListModule
++        MatGridListModule,
++        RouterOutlet
+     ],
+   providers: [],
+   bootstrap: [AppComponent]
+Index: src/app/dashboard-utenti/dashboard-utenti.component.ts
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/app/dashboard-utenti/dashboard-utenti.component.ts b/src/app/dashboard-utenti/dashboard-utenti.component.ts
+new file mode 100644
+--- /dev/null	(date 1684852941008)
++++ b/src/app/dashboard-utenti/dashboard-utenti.component.ts	(date 1684852941008)
+@@ -0,0 +1,11 @@
++import { Component } from '@angular/core';
++
++@Component({
++  selector: 'app-dashboard-utenti',
++  templateUrl: './dashboard-utenti.component.html',
++  styleUrls: ['./dashboard-utenti.component.css']
++})
++export class DashboardUtentiComponent {
++  private uri:string = "http://localhost:8080/admin/utents";
++
++}
+Index: .idea/workspace.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+><?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project version=\"4\">\n  <component name=\"AutoImportSettings\">\n    <option name=\"autoReloadType\" value=\"SELECTIVE\" />\n  </component>\n  <component name=\"ChangeListManager\">\n    <list default=\"true\" id=\"a8875132-8917-4eb2-af27-24396cea04a3\" name=\"Changes\" comment=\"auth\">\n      <change beforePath=\"$PROJECT_DIR$/.idea/workspace.xml\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/.idea/workspace.xml\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/src/app/Access/login-page/login-page.component.css\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/app/Access/login-page/login-page.component.css\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/src/app/Access/login-page/login-page.component.html\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/app/Access/login-page/login-page.component.html\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/src/app/Access/login/login.component.css\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/app/Access/login/login.component.css\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/src/app/Access/login/login.component.html\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/app/Access/login/login.component.html\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/src/app/Access/login/login.component.ts\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/app/Access/login/login.component.ts\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/src/app/app.module.ts\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/app/app.module.ts\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/src/index.html\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/index.html\" afterDir=\"false\" />\n    </list>\n    <option name=\"SHOW_DIALOG\" value=\"false\" />\n    <option name=\"HIGHLIGHT_CONFLICTS\" value=\"true\" />\n    <option name=\"HIGHLIGHT_NON_ACTIVE_CHANGELIST\" value=\"false\" />\n    <option name=\"LAST_RESOLUTION\" value=\"IGNORE\" />\n  </component>\n  <component name=\"FileTemplateManagerImpl\">\n    <option name=\"RECENT_TEMPLATES\">\n      <list>\n        <option value=\"TypeScript File\" />\n      </list>\n    </option>\n  </component>\n  <component name=\"Git.Settings\">\n    <option name=\"RECENT_BRANCH_BY_REPOSITORY\">\n      <map>\n        <entry key=\"$PROJECT_DIR$\" value=\"main\" />\n      </map>\n    </option>\n    <option name=\"RECENT_GIT_ROOT_PATH\" value=\"$PROJECT_DIR$\" />\n  </component>\n  <component name=\"GitHubPullRequestSearchHistory\">{\n  &quot;lastFilter&quot;: {\n    &quot;state&quot;: &quot;OPEN&quot;\n  }\n}</component>\n  <component name=\"GithubPullRequestsUISettings\">\n    <option name=\"selectedUrlAndAccountId\">\n      <UrlAndAccount>\n        <option name=\"accountId\" value=\"c6b46a64-d56d-44fc-b96e-1b5531ce9690\" />\n        <option name=\"url\" value=\"https://github.com/PasqualeMaggio/EventiFrontEnd.git\" />\n      </UrlAndAccount>\n    </option>\n  </component>\n  <component name=\"MarkdownSettingsMigration\">\n    <option name=\"stateVersion\" value=\"1\" />\n  </component>\n  <component name=\"ProjectId\" id=\"2PPksM7ffxXP0tdcQfboCVhXy8N\" />\n  <component name=\"ProjectLevelVcsManager\">\n    <ConfirmationsSetting value=\"2\" id=\"Add\" />\n  </component>\n  <component name=\"ProjectViewState\">\n    <option name=\"hideEmptyMiddlePackages\" value=\"true\" />\n    <option name=\"showLibraryContents\" value=\"true\" />\n  </component>\n  <component name=\"PropertiesComponent\">{\n  &quot;keyToString&quot;: {\n    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,\n    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,\n    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,\n    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,\n    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,\n    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,\n    &quot;last_opened_file_path&quot;: &quot;/Users/pasqualemaggio/WebstormProjects/EventiFrontEnd&quot;,\n    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,\n    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,\n    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,\n    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,\n    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,\n    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,\n    &quot;ts.external.directory.path&quot;: &quot;C:\\\\Users\\\\angel\\\\WebstormProjects\\\\EventiFrontEnd\\\\node_modules\\\\typescript\\\\lib&quot;,\n    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;\n  }\n}</component>\n  <component name=\"RecentsManager\">\n    <key name=\"MoveFile.RECENT_KEYS\">\n      <recent name=\"$PROJECT_DIR$/src/app/test\" />\n      <recent name=\"$PROJECT_DIR$/src/app/old\" />\n      <recent name=\"$PROJECT_DIR$/src/app/components\" />\n    </key>\n  </component>\n  <component name=\"RunManager\" selected=\"npm.Angular CLI Server\">\n    <configuration name=\"Angular Application\" type=\"JavascriptDebugType\" uri=\"http://localhost:4200\">\n      <method v=\"2\" />\n    </configuration>\n    <configuration name=\"Angular CLI Server\" type=\"js.build_tools.npm\">\n      <package-json value=\"$PROJECT_DIR$/package.json\" />\n      <command value=\"run\" />\n      <scripts>\n        <script value=\"start\" />\n      </scripts>\n      <node-interpreter value=\"project\" />\n      <envs />\n      <method v=\"2\" />\n    </configuration>\n    <configuration name=\"build\" type=\"js.build_tools.npm\" nameIsGenerated=\"true\">\n      <package-json value=\"$PROJECT_DIR$/package.json\" />\n      <command value=\"run\" />\n      <scripts>\n        <script value=\"build\" />\n      </scripts>\n      <node-interpreter value=\"project\" />\n      <envs />\n      <method v=\"2\" />\n    </configuration>\n    <list>\n      <item itemvalue=\"JavaScript Debug.Angular Application\" />\n      <item itemvalue=\"npm.Angular CLI Server\" />\n      <item itemvalue=\"npm.build\" />\n    </list>\n  </component>\n  <component name=\"SpellCheckerSettings\" RuntimeDictionaries=\"0\" Folders=\"0\" CustomDictionaries=\"0\" DefaultDictionary=\"application-level\" UseSingleDictionary=\"true\" transferred=\"true\" />\n  <component name=\"TaskManager\">\n    <task active=\"true\" id=\"Default\" summary=\"Default task\">\n      <changelist id=\"a8875132-8917-4eb2-af27-24396cea04a3\" name=\"Changes\" comment=\"\" />\n      <created>1683366310105</created>\n      <option name=\"number\" value=\"Default\" />\n      <option name=\"presentableId\" value=\"Default\" />\n      <updated>1683366310105</updated>\n      <workItem from=\"1683366311360\" duration=\"2092000\" />\n      <workItem from=\"1683371735615\" duration=\"673000\" />\n      <workItem from=\"1683478781479\" duration=\"3410000\" />\n      <workItem from=\"1683487099775\" duration=\"1199000\" />\n      <workItem from=\"1683562426743\" duration=\"74000\" />\n      <workItem from=\"1683562519178\" duration=\"563000\" />\n      <workItem from=\"1684052922542\" duration=\"744000\" />\n      <workItem from=\"1684098087729\" duration=\"915000\" />\n      <workItem from=\"1684100867110\" duration=\"1329000\" />\n      <workItem from=\"1684137437095\" duration=\"1827000\" />\n      <workItem from=\"1684588861242\" duration=\"9117000\" />\n    </task>\n    <task id=\"LOCAL-00001\" summary=\"creazione del modulo eventi\">\n      <created>1683367203652</created>\n      <option name=\"number\" value=\"00001\" />\n      <option name=\"presentableId\" value=\"LOCAL-00001\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1683367203652</updated>\n    </task>\n    <task id=\"LOCAL-00002\" summary=\"creazione dei vari moduli\">\n      <created>1683375600526</created>\n      <option name=\"number\" value=\"00002\" />\n      <option name=\"presentableId\" value=\"LOCAL-00002\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1683375600526</updated>\n    </task>\n    <task id=\"LOCAL-00003\" summary=\"modulo programma\">\n      <created>1683376583764</created>\n      <option name=\"number\" value=\"00003\" />\n      <option name=\"presentableId\" value=\"LOCAL-00003\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1683376583764</updated>\n    </task>\n    <task id=\"LOCAL-00004\" summary=\"auth\">\n      <created>1683455275753</created>\n      <option name=\"number\" value=\"00004\" />\n      <option name=\"presentableId\" value=\"LOCAL-00004\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1683455275753</updated>\n    </task>\n    <option name=\"localTasksCounter\" value=\"5\" />\n    <servers />\n  </component>\n  <component name=\"TypeScriptGeneratedFilesManager\">\n    <option name=\"version\" value=\"3\" />\n  </component>\n  <component name=\"Vcs.Log.Tabs.Properties\">\n    <option name=\"TAB_STATES\">\n      <map>\n        <entry key=\"MAIN\">\n          <value>\n            <State />\n          </value>\n        </entry>\n      </map>\n    </option>\n  </component>\n  <component name=\"VcsManagerConfiguration\">\n    <option name=\"ADD_EXTERNAL_FILES_SILENTLY\" value=\"true\" />\n    <MESSAGE value=\"creazione del modulo eventi\" />\n    <MESSAGE value=\"creazione dei vari moduli\" />\n    <MESSAGE value=\"modulo programma\" />\n    <MESSAGE value=\"auth\" />\n    <option name=\"LAST_COMMIT_MESSAGE\" value=\"auth\" />\n  </component>\n  <component name=\"XDebuggerManager\">\n    <breakpoint-manager>\n      <breakpoints>\n        <line-breakpoint enabled=\"true\" type=\"javascript\">\n          <url>file://$PROJECT_DIR$/src/app/old/components/login/login.component.ts</url>\n          <line>14</line>\n          <option name=\"timeStamp\" value=\"3\" />\n        </line-breakpoint>\n        <line-breakpoint enabled=\"true\" type=\"javascript\">\n          <url>file://$PROJECT_DIR$/src/app/old/services/http-rest.service.ts</url>\n          <line>34</line>\n          <option name=\"timeStamp\" value=\"5\" />\n        </line-breakpoint>\n        <line-breakpoint enabled=\"true\" type=\"javascript\">\n          <url>file://$PROJECT_DIR$/src/app/old/services/http-rest.service.ts</url>\n          <line>25</line>\n          <option name=\"timeStamp\" value=\"6\" />\n        </line-breakpoint>\n        <line-breakpoint enabled=\"true\" type=\"javascript\">\n          <url>file://$PROJECT_DIR$/src/app/old/test/test-con-id-component/test-con-id-component.component.ts</url>\n          <line>32</line>\n          <option name=\"timeStamp\" value=\"7\" />\n        </line-breakpoint>\n      </breakpoints>\n    </breakpoint-manager>\n    <watches-manager>\n      <configuration name=\"js.build_tools.npm\">\n        <watch expression=\"username\" />\n      </configuration>\n    </watches-manager>\n  </component>\n</project>
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/workspace.xml b/.idea/workspace.xml
+--- a/.idea/workspace.xml	(revision bc18115a29b3f7ea15969ee37ca7f950c1475a9f)
++++ b/.idea/workspace.xml	(date 1684852900771)
+@@ -5,14 +5,15 @@
+   </component>
+   <component name="ChangeListManager">
+     <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="auth">
++      <change afterPath="$PROJECT_DIR$/src/app/dashboard-utenti/dashboard-utenti.component.css" afterDir="false" />
++      <change afterPath="$PROJECT_DIR$/src/app/dashboard-utenti/dashboard-utenti.component.html" afterDir="false" />
++      <change afterPath="$PROJECT_DIR$/src/app/dashboard-utenti/dashboard-utenti.component.spec.ts" afterDir="false" />
++      <change afterPath="$PROJECT_DIR$/src/app/dashboard-utenti/dashboard-utenti.component.ts" afterDir="false" />
++      <change afterPath="$PROJECT_DIR$/src/app/services/auth-interceptor.service.spec.ts" afterDir="false" />
++      <change afterPath="$PROJECT_DIR$/src/app/services/auth-interceptor.service.ts" afterDir="false" />
+       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/src/app/Access/login-page/login-page.component.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Access/login-page/login-page.component.css" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/src/app/Access/login-page/login-page.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Access/login-page/login-page.component.html" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/src/app/Access/login/login.component.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Access/login/login.component.css" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/src/app/Access/login/login.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Access/login/login.component.html" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/src/app/Access/login/login.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Access/login/login.component.ts" afterDir="false" />
++      <change beforePath="$PROJECT_DIR$/src/app/app-routing.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app-routing.module.ts" afterDir="false" />
+       <change beforePath="$PROJECT_DIR$/src/app/app.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.module.ts" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/src/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.html" afterDir="false" />
+     </list>
+     <option name="SHOW_DIALOG" value="false" />
+     <option name="HIGHLIGHT_CONFLICTS" value="true" />
+@@ -58,25 +59,25 @@
+     <option name="hideEmptyMiddlePackages" value="true" />
+     <option name="showLibraryContents" value="true" />
+   </component>
+-  <component name="PropertiesComponent">{
+-  &quot;keyToString&quot;: {
+-    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+-    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+-    &quot;last_opened_file_path&quot;: &quot;/Users/pasqualemaggio/WebstormProjects/EventiFrontEnd&quot;,
+-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+-    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+-    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\angel\\WebstormProjects\\EventiFrontEnd\\node_modules\\typescript\\lib&quot;,
+-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
++  <component name="PropertiesComponent"><![CDATA[{
++  "keyToString": {
++    "ASKED_ADD_EXTERNAL_FILES": "true",
++    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
++    "RunOnceActivity.OpenProjectViewOnStart": "true",
++    "RunOnceActivity.ShowReadmeOnStart": "true",
++    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
++    "WebServerToolWindowFactoryState": "false",
++    "last_opened_file_path": "/Users/pasqualemaggio/WebstormProjects/EventiFrontEnd",
++    "node.js.detected.package.eslint": "true",
++    "node.js.detected.package.tslint": "true",
++    "node.js.selected.package.eslint": "(autodetect)",
++    "node.js.selected.package.tslint": "(autodetect)",
++    "nodejs_package_manager_path": "npm",
++    "run.code.analysis.last.selected.profile": "pProject Default",
++    "ts.external.directory.path": "/Users/pasqualemaggio/WebstormProjects/EventiFrontEnd/node_modules/typescript/lib",
++    "vue.rearranger.settings.migration": "true"
+   }
+-}</component>
++}]]></component>
+   <component name="RecentsManager">
+     <key name="MoveFile.RECENT_KEYS">
+       <recent name="$PROJECT_DIR$/src/app/test" />
+Index: src/app/services/auth-interceptor.service.spec.ts
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/app/services/auth-interceptor.service.spec.ts b/src/app/services/auth-interceptor.service.spec.ts
+new file mode 100644
+--- /dev/null	(date 1684852852824)
++++ b/src/app/services/auth-interceptor.service.spec.ts	(date 1684852852824)
+@@ -0,0 +1,16 @@
++import { TestBed } from '@angular/core/testing';
++
++import { AuthInterceptorService } from './auth-interceptor.service';
++
++describe('AuthInterceptorService', () => {
++  let service: AuthInterceptorService;
++
++  beforeEach(() => {
++    TestBed.configureTestingModule({});
++    service = TestBed.inject(AuthInterceptorService);
++  });
++
++  it('should be created', () => {
++    expect(service).toBeTruthy();
++  });
++});
+Index: src/app/services/auth-interceptor.service.ts
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/app/services/auth-interceptor.service.ts b/src/app/services/auth-interceptor.service.ts
+new file mode 100644
+--- /dev/null	(date 1684852912308)
++++ b/src/app/services/auth-interceptor.service.ts	(date 1684852912308)
+@@ -0,0 +1,29 @@
++import { Injectable } from '@angular/core';
++import {HttpEvent, HttpHandler, HttpRequest} from "@angular/common/http";
++import {Observable} from "rxjs";
++
++@Injectable({
++  providedIn: 'root'
++})
++export class AuthInterceptorService {
++
++  constructor() { }
++
++
++  intercept(req: HttpRequest<any>, next: HttpHandler): Observable<HttpEvent<any>> {
++    // TODO autenticazione admin di prova
++    const username = 'email';
++    const password = 'password';
++
++    // Codifica le credenziali in base64
++    const encodedCredentials = btoa(`${username}:${password}`);
++    const authRequest = req.clone({
++      setHeaders: {
++        Authorization: `Basic ${encodedCredentials}`
++      }
++    });
++
++    // Prosegui con la richiesta modificata
++    return next.handle(authRequest);
++  }
++}
+Index: src/app/dashboard-utenti/dashboard-utenti.component.spec.ts
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/app/dashboard-utenti/dashboard-utenti.component.spec.ts b/src/app/dashboard-utenti/dashboard-utenti.component.spec.ts
+new file mode 100644
+--- /dev/null	(date 1684852719747)
++++ b/src/app/dashboard-utenti/dashboard-utenti.component.spec.ts	(date 1684852719747)
+@@ -0,0 +1,21 @@
++import { ComponentFixture, TestBed } from '@angular/core/testing';
++
++import { DashboardUtentiComponent } from './dashboard-utenti.component';
++
++describe('DashboardUtentiComponent', () => {
++  let component: DashboardUtentiComponent;
++  let fixture: ComponentFixture<DashboardUtentiComponent>;
++
++  beforeEach(() => {
++    TestBed.configureTestingModule({
++      declarations: [DashboardUtentiComponent]
++    });
++    fixture = TestBed.createComponent(DashboardUtentiComponent);
++    component = fixture.componentInstance;
++    fixture.detectChanges();
++  });
++
++  it('should create', () => {
++    expect(component).toBeTruthy();
++  });
++});
+Index: src/app/dashboard-utenti/dashboard-utenti.component.html
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/app/dashboard-utenti/dashboard-utenti.component.html b/src/app/dashboard-utenti/dashboard-utenti.component.html
+new file mode 100644
+--- /dev/null	(date 1684852786097)
++++ b/src/app/dashboard-utenti/dashboard-utenti.component.html	(date 1684852786097)
+@@ -0,0 +1,3 @@
++<h1>Dasboard degli utenti</h1>
++
++<p>dashboard-utenti works!</p>
+diff --git a/src/app/dashboard-utenti/dashboard-utenti.component.css b/src/app/dashboard-utenti/dashboard-utenti.component.css
+new file mode 100644
