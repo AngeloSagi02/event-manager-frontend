@@ -1,15 +1,17 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
-import {DashboardComponent} from "./old/components/dashboard/dashboard.component";
-import {LoginComponent} from "./old/components/login/login.component";
-import {RegisterComponent} from "./old/components/register/register.component";
-import {TestConIdComponentComponent} from "./old/test/test-con-id-component/test-con-id-component.component";
+import {DeleteButtonTestingComponent} from "./test/delete-button-testing/delete-button-testing.component";
+import {DashboardUtentiComponent} from "./dashboard-utenti/dashboard-utenti.component";
+import {RegistrationComponent} from "./Access/registration/registration.component";
+import {LoginPageComponent} from "./Access/login-page/login-page.component";
 
 const routes: Routes = [
-  {path: "", component: DashboardComponent},
  // {path: "login", component: LoginComponent},
  // {path: "register", component: RegisterComponent},
-  {path: "test/:id", component:TestConIdComponentComponent}
+  {path: "", component: LoginPageComponent},
+  {path: "deleteComponent", component: DeleteButtonTestingComponent},
+  {path: "dashboardUtenti", component: DashboardUtentiComponent},
+  {path: "registrazione", component:RegistrationComponent},
 ];
 
 @NgModule({

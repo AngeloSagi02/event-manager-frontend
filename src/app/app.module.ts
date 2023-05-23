@@ -15,6 +15,13 @@ import {MatGridListModule} from "@angular/material/grid-list";
 import {MatIconModule} from '@angular/material/icon';
 import { RegistrationComponent } from './Access/registration/registration.component';
 import {MatCheckboxModule} from "@angular/material/checkbox";
+import {RouterOutlet} from "@angular/router";
+import { DashboardUtentiComponent } from './dashboard-utenti/dashboard-utenti.component';
+import {HTTP_INTERCEPTORS} from "@angular/common/http";
+import {AuthInterceptorService} from "./_services/auth-interceptor.service";
+import {AppRoutingModule} from "./app-routing.module";
+import {DeleteButtonComponent} from "./basicComponent/delete-button/delete-button.component";
+import {DeleteButtonTestingComponent} from "./test/delete-button-testing/delete-button-testing.component";
 
 @NgModule({
   declarations: [
@@ -22,7 +29,10 @@ import {MatCheckboxModule} from "@angular/material/checkbox";
     LoginPageComponent,
     LoginComponent,
     LoginComponent,
+    DashboardUtentiComponent,
     RegistrationComponent,
+      DeleteButtonComponent,
+      DeleteButtonTestingComponent
   ],
     imports: [
         BrowserModule,
@@ -35,9 +45,15 @@ import {MatCheckboxModule} from "@angular/material/checkbox";
         MatSelectModule,
         MatButtonModule,
         MatGridListModule,
-        MatCheckboxModule
+        MatCheckboxModule,
+        RouterOutlet,
+        AppRoutingModule
     ],
-  providers: [],
+  providers: [
+      {
+          provide: HTTP_INTERCEPTORS, useClass: AuthInterceptorService, multi: true
+      }
+  ],
   bootstrap: [AppComponent]
 })
 export class AppModule { }

@@ -5,14 +5,32 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="auth">
+      <change afterPath="$PROJECT_DIR$/src/app/_services/auth-interceptor.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/auth-interceptor.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/biglietto.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/biglietto.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/car-park.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/car-park.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/categoria.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/categoria.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/evento.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/evento.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/immagini-evento.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/immagini-evento.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/programma-evento.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/programma-evento.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/recensione.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/recensione.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/utente.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/utente.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/dashboard-utenti/dashboard-utenti.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/dashboard-utenti/dashboard-utenti.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/dashboard-utenti/dashboard-utenti.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/dashboard-utenti/dashboard-utenti.component.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/Access/login-page/login-page.component.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Access/login-page/login-page.component.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/Access/login-page/login-page.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Access/login-page/login-page.component.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/Access/login/login.component.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Access/login/login.component.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/Access/login/login.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Access/login/login.component.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/Access/login/login.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Access/login/login.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/app-routing.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app-routing.module.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/app.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.component.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/app.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.module.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -73,12 +91,13 @@
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\angel\\WebstormProjects\\EventiFrontEnd\\node_modules\\typescript\\lib&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Users/pasqualemaggio/WebstormProjects/EventiFrontEnd/node_modules/typescript/lib&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/app/_services" />
       <recent name="$PROJECT_DIR$/src/app/test" />
       <recent name="$PROJECT_DIR$/src/app/old" />
       <recent name="$PROJECT_DIR$/src/app/components" />
