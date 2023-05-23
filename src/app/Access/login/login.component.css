@@ -1,14 +1,17 @@
-.example-form {
-    min-width: 100px;
-    max-width: 500px;
-    width: 100%;
+.form-login {
+    margin: 100px;
 }
 
-.example-full-width {
+.full-width {
     width: 100%;
 }
-
 .buttonMargin{
-    margin: 8px 8px 8px 8px;
-    width: 200px;
+    margin: 20px 20px 20px 20px;
+    position: relative;
+
+}
+
+.rec-pss{
+    align-items: center;
+    text-align: center;
 }
