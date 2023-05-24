@@ -5,7 +5,7 @@ import { AppComponent } from './app.component';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import {MatExpansionModule} from "@angular/material/expansion";
 import {MatInputModule} from "@angular/material/input";
-import {ReactiveFormsModule} from "@angular/forms";
+import {FormsModule, ReactiveFormsModule} from "@angular/forms";
 import {MatOptionModule} from "@angular/material/core";
 import {MatSelectModule} from "@angular/material/select";
 import {MatButtonModule} from "@angular/material/button";
@@ -17,13 +17,11 @@ import { RegistrationComponent } from './Access/registration/registration.compon
 import {MatCheckboxModule} from "@angular/material/checkbox";
 import {RouterOutlet} from "@angular/router";
 import { DashboardUtentiComponent } from './dashboard-utenti/dashboard-utenti.component';
-import {HTTP_INTERCEPTORS, HttpClientModule} from "@angular/common/http";
+import {HTTP_INTERCEPTORS} from "@angular/common/http";
 import {AuthInterceptorService} from "./_services/auth-interceptor.service";
 import {AppRoutingModule} from "./app-routing.module";
 import {DeleteButtonComponent} from "./basicComponent/delete-button/delete-button.component";
 import {DeleteButtonTestingComponent} from "./test/delete-button-testing/delete-button-testing.component";
-import { HomeComponent } from './home/home.component';
-import {MatFormFieldModule} from "@angular/material/form-field";
 
 @NgModule({
   declarations: [
@@ -34,8 +32,7 @@ import {MatFormFieldModule} from "@angular/material/form-field";
     DashboardUtentiComponent,
     RegistrationComponent,
       DeleteButtonComponent,
-      DeleteButtonTestingComponent,
-      HomeComponent
+      DeleteButtonTestingComponent
   ],
     imports: [
         BrowserModule,
@@ -51,11 +48,7 @@ import {MatFormFieldModule} from "@angular/material/form-field";
         MatCheckboxModule,
         RouterOutlet,
         AppRoutingModule,
-        HttpClientModule,
-        MatFormFieldModule,
-        MatInputModule,
-        MatButtonModule,
-        MatIconModule,
+        FormsModule
     ],
   providers: [
       {

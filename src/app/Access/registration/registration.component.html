@@ -1,52 +1,53 @@
 
 <!-- Registrazione -->
 
-<form class="form-registration" [formGroup]="registerUser">
+
+<form class="form-registration"   >
     <div class="rett">
         <div class="rett-dx">
             <h1>REGISTRAZIONE</h1>
             <mat-form-field class="full-width">
                 <mat-label>Nome</mat-label>
-                <input  type="" matInput formControlName="" required>
+                <input  type="" matInput  required>
                 <mat-hint></mat-hint>
             </mat-form-field>
             <mat-form-field class="full-width">
                 <mat-label>Cognome</mat-label>
-                <input  type="" matInput formControlName="" required>
+                <input  type="" matInput  required>
                 <mat-hint></mat-hint>
             </mat-form-field>
             <!-- DA INSERIRE PICK DATE-->
             <mat-form-field class="full-width">
                 <mat-label>Data di Nascita</mat-label>
-                <input  type="" matInput formControlName="" required>
+                <input  type="" matInput  required>
                 <mat-hint></mat-hint>
             </mat-form-field>
             <mat-form-field class="full-width">
                 <mat-label>Username</mat-label>
-                <input  type="" matInput formControlName="" required>
+                <input  type="" matInput  required>
                 <mat-hint></mat-hint>
             </mat-form-field>
             <mat-form-field class="full-width">
                 <mat-label>Email</mat-label>
-                <input  type="email" matInput formControlName="email" required>
+                <input  type="email" matInput f required>
                 <mat-hint></mat-hint>
                 </mat-form-field>
             <mat-form-field class="full-width">
-                <input matInput placeholder="Password" type="password" formControlName="password" required>
+                <input matInput placeholder="Password" type="password"  required>
             </mat-form-field>
         </div>
         <div class="rett-sx">
             <h1>SCEGLI I TUOI INTERESSI:</h1>
             <section class="" >
-                <p><mat-checkbox formControlName="">Musica</mat-checkbox></p>
-                <p><mat-checkbox formControlName="">Informatica e Tecnologia</mat-checkbox></p>
-                <p><mat-checkbox formControlName="">Sport</mat-checkbox></p>
-                <p><mat-checkbox formControlName="">Cinema e Teatro</mat-checkbox></p>
-                <p><mat-checkbox formControlName="">Enogastronomia</mat-checkbox></p>
-                <p><mat-checkbox formControlName="">Arte</mat-checkbox></p>
-                <p><mat-checkbox formControlName="">Ambiente</mat-checkbox></p>
-                <p><mat-checkbox formControlName="">Design</mat-checkbox></p>
-                <p><mat-checkbox formControlName="">Salute</mat-checkbox></p>
+                <p><mat-checkbox >Musica</mat-checkbox></p>
+                <p><mat-checkbox >Informatica e Tecnologia</mat-checkbox></p>
+                <p><mat-checkbox >Sport</mat-checkbox></p>
+                <p><mat-checkbox >Cinema e Teatro</mat-checkbox></p>
+                <p><mat-checkbox >Enogastronomia</mat-checkbox></p>
+                <p><mat-checkbox >Arte</mat-checkbox></p>
+                <p><mat-checkbox >Ambiente</mat-checkbox></p>
+                <p><mat-checkbox >Design</mat-checkbox></p>
+                <p><mat-checkbox >Salute</mat-checkbox></p>
             </section>
 
         </div>
@@ -54,4 +55,6 @@
             <button class="full-width " mat-raised-button>Registrati</button>
         </div>
     </div>
+
+
 </form>

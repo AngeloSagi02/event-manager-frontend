@@ -1,5 +1,5 @@
 import {Component, ElementRef} from '@angular/core';
-import {FormControl, FormGroup, Validators} from "@angular/forms";
+import {FormGroup} from "@angular/forms";
 
 @Component({
   selector: 'app-registration',
@@ -9,11 +9,10 @@ import {FormControl, FormGroup, Validators} from "@angular/forms";
 export class RegistrationComponent {
 
   constructor(private elementRef: ElementRef) {}  //BACKGROUND COLOR
+  formRegistrazione: FormGroup | undefined;
   ngAfterViewInit() {
     this.elementRef.nativeElement.ownerDocument
         .body.style.backgroundColor = '#4EC353';
   }
-  registerUser: FormGroup = new FormGroup(
-      {})
 
 }
