@@ -6,12 +6,10 @@ import {RegistrationComponent} from "./Access/registration/registration.componen
 import {LoginPageComponent} from "./Access/login-page/login-page.component";
 
 const routes: Routes = [
- // {path: "login", component: LoginComponent},
- // {path: "register", component: RegisterComponent},
-  {path: "", component: LoginPageComponent},
+    {path: "", component: RegistrationComponent},
   {path: "deleteComponent", component: DeleteButtonTestingComponent},
   {path: "dashboardUtenti", component: DashboardUtentiComponent},
-  {path: "registrazione", component:RegistrationComponent},
+  {path: "registrazione", component: RegistrationComponent},
 ];
 
 @NgModule({

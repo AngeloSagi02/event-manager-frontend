@@ -17,11 +17,13 @@ import { RegistrationComponent } from './Access/registration/registration.compon
 import {MatCheckboxModule} from "@angular/material/checkbox";
 import {RouterOutlet} from "@angular/router";
 import { DashboardUtentiComponent } from './dashboard-utenti/dashboard-utenti.component';
-import {HTTP_INTERCEPTORS} from "@angular/common/http";
+import {HTTP_INTERCEPTORS, HttpClientModule} from "@angular/common/http";
 import {AuthInterceptorService} from "./_services/auth-interceptor.service";
 import {AppRoutingModule} from "./app-routing.module";
 import {DeleteButtonComponent} from "./basicComponent/delete-button/delete-button.component";
 import {DeleteButtonTestingComponent} from "./test/delete-button-testing/delete-button-testing.component";
+import { HomeComponent } from './home/home.component';
+import {MatFormFieldModule} from "@angular/material/form-field";
 
 @NgModule({
   declarations: [
@@ -32,7 +34,8 @@ import {DeleteButtonTestingComponent} from "./test/delete-button-testing/delete-
     DashboardUtentiComponent,
     RegistrationComponent,
       DeleteButtonComponent,
-      DeleteButtonTestingComponent
+      DeleteButtonTestingComponent,
+      HomeComponent
   ],
     imports: [
         BrowserModule,
@@ -47,7 +50,12 @@ import {DeleteButtonTestingComponent} from "./test/delete-button-testing/delete-
         MatGridListModule,
         MatCheckboxModule,
         RouterOutlet,
-        AppRoutingModule
+        AppRoutingModule,
+        HttpClientModule,
+        MatFormFieldModule,
+        MatInputModule,
+        MatButtonModule,
+        MatIconModule,
     ],
   providers: [
       {

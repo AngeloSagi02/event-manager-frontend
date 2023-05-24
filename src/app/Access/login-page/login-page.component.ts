@@ -18,8 +18,6 @@ export class LoginPageComponent {
       })
   matcher = new MyErrorStateMatcher();
 
-
-
 }
 
 class MyErrorStateMatcher implements ErrorStateMatcher {

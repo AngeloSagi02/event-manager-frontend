@@ -4,32 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="auth">
-      <change afterPath="$PROJECT_DIR$/src/app/_services/auth-interceptor.service.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/auth-interceptor.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/biglietto.service.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/biglietto.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/car-park.service.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/car-park.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/categoria.service.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/categoria.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/evento.service.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/evento.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/immagini-evento.service.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/immagini-evento.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/programma-evento.service.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/programma-evento.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/recensione.service.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/recensione.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/utente.service.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/utente.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/dashboard-utenti/dashboard-utenti.component.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/dashboard-utenti/dashboard-utenti.component.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/dashboard-utenti/dashboard-utenti.component.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/dashboard-utenti/dashboard-utenti.component.ts" afterDir="false" />
+    <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="Pulsate registrati fixed">
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_23_05_23__16_31__Changes_.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_23_05_23__16_31__Changes_.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_23_05_23__16_43__Changes_.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_23_05_23__16_43__Changes_.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Access/login-page/login-page.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Access/login-page/login-page.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Access/registration/registration.component.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Access/registration/registration.component.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Access/registration/registration.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Access/registration/registration.component.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/Access/registration/registration.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Access/registration/registration.component.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/app-routing.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app-routing.module.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/app.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.component.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/app.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.module.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -68,6 +51,9 @@
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
+  <component name="PackageJsonUpdateNotifier">
+    <dismissed value="$PROJECT_DIR$/package.json" />
+  </component>
   <component name="ProjectId" id="2PPksM7ffxXP0tdcQfboCVhXy8N" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -91,7 +77,7 @@
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;/Users/pasqualemaggio/WebstormProjects/EventiFrontEnd/node_modules/typescript/lib&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Users\\angel\\WebstormProjects\\EventiFrontEnd\\node_modules\\typescript\\lib&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
@@ -152,6 +138,9 @@
       <workItem from="1684100867110" duration="1329000" />
       <workItem from="1684137437095" duration="1827000" />
       <workItem from="1684588861242" duration="9117000" />
+      <workItem from="1684866769786" duration="7529000" />
+      <workItem from="1684874793527" duration="567000" />
+      <workItem from="1684875387134" duration="394000" />
     </task>
     <task id="LOCAL-00001" summary="creazione del modulo eventi">
       <created>1683367203652</created>
@@ -188,11 +177,38 @@
     <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
+    <option name="RECENT_FILTERS">
+      <map>
+        <entry key="User">
+          <value>
+            <list>
+              <RecentGroup>
+                <option name="FILTER_VALUES">
+                  <option value="*" />
+                </option>
+              </RecentGroup>
+            </list>
+          </value>
+        </entry>
+      </map>
+    </option>
     <option name="TAB_STATES">
       <map>
         <entry key="MAIN">
           <value>
-            <State />
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="origin/main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
           </value>
         </entry>
       </map>

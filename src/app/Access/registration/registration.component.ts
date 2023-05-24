@@ -1,4 +1,5 @@
 import {Component, ElementRef} from '@angular/core';
+import {FormControl, FormGroup, Validators} from "@angular/forms";
 
 @Component({
   selector: 'app-registration',
@@ -12,4 +13,7 @@ export class RegistrationComponent {
     this.elementRef.nativeElement.ownerDocument
         .body.style.backgroundColor = '#4EC353';
   }
+  registerUser: FormGroup = new FormGroup(
+      {})
+
 }
