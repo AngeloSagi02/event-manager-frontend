@@ -10,6 +10,7 @@ import {MatOptionModule} from "@angular/material/core";
 import {MatSelectModule} from "@angular/material/select";
 import {MatButtonModule} from "@angular/material/button";
 import {LoginPageComponent} from "./Access/login-page/login-page.component";
+import {HomeComponent} from "./home/home.component";
 import {LoginComponent} from "./Access/login/login.component";
 import {MatGridListModule} from "@angular/material/grid-list";
 import {MatIconModule} from '@angular/material/icon';
@@ -26,6 +27,7 @@ import {DeleteButtonTestingComponent} from "./test/delete-button-testing/delete-
 @NgModule({
   declarations: [
     AppComponent,
+      HomeComponent,
     LoginPageComponent,
     LoginComponent,
     LoginComponent,
