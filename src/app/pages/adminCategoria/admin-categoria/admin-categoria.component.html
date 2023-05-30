@@ -1,0 +1,12 @@
+<p>pagina amministraizone della categoria</p>
+
+<p>Le categorie che gli utenti possono selezionare nel sito:</p>
+
+<p *ngFor="let categoria of value">
+    <mat-form-field>
+        <mat-label>Nome Categoria</mat-label>
+        <input matInput [value]="categoria.nomeCategoria">
+    </mat-form-field>
+    <button mat-button color="accent">Modifica</button>
+    <app-delete-button textButton="Cancella categoria" (deleteSucces)="categoriaCancellataSuccesso($event, categoria)" [deleteObserver]="this.categoriaService.cancellaCategoria(categoria)"></app-delete-button>
+</p>

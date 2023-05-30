@@ -18,11 +18,14 @@ import { RegistrationComponent } from './Access/registration/registration.compon
 import {MatCheckboxModule} from "@angular/material/checkbox";
 import {RouterOutlet} from "@angular/router";
 import { DashboardUtentiComponent } from './dashboard-utenti/dashboard-utenti.component';
-import {HTTP_INTERCEPTORS} from "@angular/common/http";
+import {HTTP_INTERCEPTORS, HttpClientModule} from "@angular/common/http";
 import {AuthInterceptorService} from "./_services/auth-interceptor.service";
 import {AppRoutingModule} from "./app-routing.module";
 import {DeleteButtonComponent} from "./basicComponent/delete-button/delete-button.component";
 import {DeleteButtonTestingComponent} from "./test/delete-button-testing/delete-button-testing.component";
+import { AdminCategoriaComponent } from './pages/adminCategoria/admin-categoria/admin-categoria.component';
+import { ErrorDialogComponent } from './basicComponent/messageDialog/error-dialog/error-dialog.component';
+import {MatDialogModule} from "@angular/material/dialog";
 
 @NgModule({
   declarations: [
@@ -34,7 +37,9 @@ import {DeleteButtonTestingComponent} from "./test/delete-button-testing/delete-
     DashboardUtentiComponent,
     RegistrationComponent,
       DeleteButtonComponent,
-      DeleteButtonTestingComponent
+      DeleteButtonTestingComponent,
+      AdminCategoriaComponent,
+      ErrorDialogComponent
   ],
     imports: [
         BrowserModule,
@@ -50,7 +55,9 @@ import {DeleteButtonTestingComponent} from "./test/delete-button-testing/delete-
         MatCheckboxModule,
         RouterOutlet,
         AppRoutingModule,
-        FormsModule
+        FormsModule,
+        MatDialogModule,
+        HttpClientModule
     ],
   providers: [
       {

@@ -1,5 +1,8 @@
 import {Component, EventEmitter, Input, Output} from '@angular/core';
 import {HttpClient, HttpErrorResponse} from "@angular/common/http";
+import {Observable} from "rxjs";
+import {ErrorDialogComponent} from "../messageDialog/error-dialog/error-dialog.component";
+import {MatDialog} from "@angular/material/dialog";
 
 @Component({
   selector: 'app-delete-button',
@@ -7,49 +10,42 @@ import {HttpClient, HttpErrorResponse} from "@angular/common/http";
   styleUrls: ['./delete-button.component.css']
 })
 export class DeleteButtonComponent {
-  @Input() textButton : string
-  @Input() deleteUri : string | undefined;
- @Output() deleteSucces = new EventEmitter();
- @Output() deleteUnsuccess = new EventEmitter();
-  public errorMessage : string
-  private error: HttpErrorResponse | undefined;
-  public showErrorMessage;
-  constructor(private http: HttpClient) {
+  @Input() textButton : string;
+ @Output() deleteSucces: EventEmitter<any> = new EventEmitter();
+ @Output() deleteUnsuccess: EventEmitter<any> = new EventEmitter();
+
+ @Input() deleteObserver : Observable<any> | undefined;
+
+  constructor(public dialog : MatDialog) {
     this.textButton = "Cancella"
-    this.deleteUri = undefined;
-    this.errorMessage = "";
-    this.showErrorMessage = false;
   }
+
+
 
   onClick() {
-    this.deleteHttpClient();
+    this.deleteObserver ?
+        this.deleteObserver.subscribe(
+            value => {
+                this.deleteSucces.emit(value);
+            },
+            error=>{
+                this.openErrorDialog(error);
+                this.deleteUnsuccess.emit(error);
+            }
+        ) :  null ;
   }
-  private setErrorMessage() {
-    this.errorMessage= this.error!.message;
-    this.showErrorMessage = true;
-  }
-  private deleteHttpClient() {
+
+    openErrorDialog(error :HttpErrorResponse) {
+        this.dialog.open(ErrorDialogComponent,{
+            data:{
+                errorVal : error
+            },
+        })
+
+    }
 
 
-    if (this.deleteUri) {
 
-    this.http.delete(this.deleteUri).subscribe(
-        data =>{
-          console.log(" CANCELLAZIONE di " + this.deleteUri + " riuscita");
-          console.log(data);
-          this.deleteSucces.emit();
-        },
-        error=> {
-          console.log(" CANCELLAZIONE di " + this.deleteUri + " non riuscita");
-          console.log(error);
-          this.error= error;
-         this.setErrorMessage();
-         this.deleteUnsuccess.emit();
-        }
 
-    )
-  }else
-    console.error("MANCA URI PER CANCELLARE");
-  }
 
 }
