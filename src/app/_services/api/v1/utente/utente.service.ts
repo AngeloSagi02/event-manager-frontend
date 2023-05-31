@@ -21,7 +21,8 @@ export interface RecoveryPassword{
 }
 
 export interface NuovaPassword{
-  password:string
+  nuovaPassword:string
+  confermaNuovaPassword:string
 }
 
 export interface Register{
