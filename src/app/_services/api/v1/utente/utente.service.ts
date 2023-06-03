@@ -1,4 +1,7 @@
 import { Injectable } from '@angular/core';
+import {ABSapiService} from "../ABSApiService/absapi.service";
+import {HttpClient} from "@angular/common/http";
+import {Observable} from "rxjs";
 
 export interface User {
   id: string;
@@ -12,9 +15,12 @@ export interface User {
   userRoles: string[];
   status: boolean;
 }
-export interface Login{
+export interface LoginIn{
   email:string
   password:string
+}
+export interface LoginOut{
+  idUtente:string
 }
 export interface RecoveryPassword{
   email :string
@@ -40,7 +46,16 @@ export interface Register{
   providedIn: 'root'
 })
 
-export class UtenteService {
+export class UtenteService extends ABSapiService{
 
-  constructor() { }
+  constructor(private http: HttpClient) {
+    super("login", "admin/login/");
+  }
+
+  // todo verificare
+  public inviaDatiAccesso(loginData : LoginIn) : Observable<LoginOut>{
+    return this.http.post<LoginOut>(this.endPoint, loginData);
+  }
+
+
 }

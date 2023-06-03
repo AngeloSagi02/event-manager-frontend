@@ -10,7 +10,7 @@ import {MatOptionModule} from "@angular/material/core";
 import {MatSelectModule} from "@angular/material/select";
 import {MatButtonModule} from "@angular/material/button";
 import {LoginPageComponent} from "./PagesComponent/Access/login-page/login-page.component";
-import {HomeComponent} from "./home/home.component";
+import {HomeComponent} from "./test/home/home.component";
 import {LoginComponent} from "./PagesComponent/Access/login/login.component";
 import {MatGridListModule} from "@angular/material/grid-list";
 import {MatIconModule} from '@angular/material/icon';

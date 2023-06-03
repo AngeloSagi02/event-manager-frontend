@@ -1,6 +1,6 @@
 
 <!-- login -->
-
+<router-outlet>
 <form class="form-login" [formGroup]="loginAccess">
     <mat-form-field class="full-width">
         <mat-label>Email</mat-label>
@@ -31,4 +31,8 @@
     <div class="rec-pss">
         <a href=""> Recupero password </a>
     </div>
+
+    <!-- todo angelo errorelogin mostra un messaggio quando i dati non sono corretti -->
+    <p *ngIf="erroreLogin">{{erroreLogin}}</p>
 </form>
+</router-outlet>

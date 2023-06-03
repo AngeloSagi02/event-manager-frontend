@@ -4,9 +4,13 @@ import {DeleteButtonTestingComponent} from "./test/delete-button-testing/delete-
 import {RegistrationComponent} from "./PagesComponent/Access/registration/registration.component";
 import {AdminCategoriaComponent} from "./PagesComponent/adminCategoria/admin-categoria/admin-categoria.component";
 import {PageNotFoundComponent} from "./PagesComponent/NotFound/page-not-found/page-not-found.component";
+import {LoginPageComponent} from "./PagesComponent/Access/login-page/login-page.component";
+import {LoginComponent} from "./PagesComponent/Access/login/login.component";
 
 const routes: Routes = [
-    {path: "", component: RegistrationComponent},
+    {path: "", component: LoginPageComponent},
+  {path: "registrazione",component:RegistrationComponent},
+
   {path: "deleteComponent", component: DeleteButtonTestingComponent},
   {path: "registrazione", component: RegistrationComponent},
   {path: "categoriaAdmin" , component:AdminCategoriaComponent},

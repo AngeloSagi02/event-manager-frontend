@@ -1,6 +1,8 @@
 import {Component, ElementRef} from '@angular/core';
 import {FormControl, FormGroup, FormGroupDirective, NgForm, Validators} from "@angular/forms";
 import {ErrorStateMatcher} from "@angular/material/core";
+import {ApplicationService} from "../../../_services/programServices/application.service";
+import {LoginIn, UtenteService} from "../../../_services/api/v1/utente/utente.service";
 
 @Component({
   selector: 'app-login',
@@ -9,7 +11,7 @@ import {ErrorStateMatcher} from "@angular/material/core";
 })
 export class LoginComponent {
 
-    constructor(private elementRef: ElementRef) {}  //BACKGROUND COLOR
+    constructor(private elementRef: ElementRef, private user: UtenteService) {}  //BACKGROUND COLOR
     ngAfterViewInit() {
         this.elementRef.nativeElement.ownerDocument
             .body.style.backgroundColor = '#4EC353';
@@ -22,9 +24,22 @@ export class LoginComponent {
         password: new FormControl('', [Validators.required, Validators.min(3)])
       })
   matcher = new MyErrorStateMatcher();
+    erroreLogin: string = "";
 
 
     accediClick() {
+        this.user.inviaDatiAccesso(
+            this.loginAccess.value as LoginIn
+        ).subscribe(
+            value => {
+                // se i dati sono corretti
+                console.log("risultato del login" + value);
+                
+            },
+            error => {
+                // se i dati sono sbagliati
+                this.erroreLogin = "i dati non sono corretti";
+            })
         // todo accedi
     }
 
