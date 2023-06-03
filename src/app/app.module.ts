@@ -9,37 +9,41 @@ import {FormsModule, ReactiveFormsModule} from "@angular/forms";
 import {MatOptionModule} from "@angular/material/core";
 import {MatSelectModule} from "@angular/material/select";
 import {MatButtonModule} from "@angular/material/button";
-import {LoginPageComponent} from "./Access/login-page/login-page.component";
+import {LoginPageComponent} from "./PagesComponent/Access/login-page/login-page.component";
 import {HomeComponent} from "./home/home.component";
-import {LoginComponent} from "./Access/login/login.component";
+import {LoginComponent} from "./PagesComponent/Access/login/login.component";
 import {MatGridListModule} from "@angular/material/grid-list";
 import {MatIconModule} from '@angular/material/icon';
-import { RegistrationComponent } from './Access/registration/registration.component';
+import { RegistrationComponent } from './PagesComponent/Access/registration/registration.component';
 import {MatCheckboxModule} from "@angular/material/checkbox";
 import {RouterOutlet} from "@angular/router";
-import { DashboardUtentiComponent } from './dashboard-utenti/dashboard-utenti.component';
 import {HTTP_INTERCEPTORS, HttpClientModule} from "@angular/common/http";
 import {AuthInterceptorService} from "./_services/auth-interceptor.service";
 import {AppRoutingModule} from "./app-routing.module";
 import {DeleteButtonComponent} from "./basicComponent/delete-button/delete-button.component";
 import {DeleteButtonTestingComponent} from "./test/delete-button-testing/delete-button-testing.component";
-import { AdminCategoriaComponent } from './pages/adminCategoria/admin-categoria/admin-categoria.component';
+import { AdminCategoriaComponent } from './PagesComponent/adminCategoria/admin-categoria/admin-categoria.component';
 import { ErrorDialogComponent } from './basicComponent/messageDialog/error-dialog/error-dialog.component';
 import {MatDialogModule} from "@angular/material/dialog";
+import { PageNotFoundComponent } from './PagesComponent/NotFound/page-not-found/page-not-found.component';
+import { HeaderComponent } from './PagesComponent/HeaderFooter/header/header.component';
+import { FooterComponent } from './PagesComponent/HeaderFooter/footer/footer.component';
 
 @NgModule({
   declarations: [
-    AppComponent,
+      AppComponent,
       HomeComponent,
     LoginPageComponent,
     LoginComponent,
     LoginComponent,
-    DashboardUtentiComponent,
     RegistrationComponent,
       DeleteButtonComponent,
       DeleteButtonTestingComponent,
       AdminCategoriaComponent,
-      ErrorDialogComponent
+      ErrorDialogComponent,
+      PageNotFoundComponent,
+      HeaderComponent,
+      FooterComponent,
   ],
     imports: [
         BrowserModule,
@@ -57,7 +61,7 @@ import {MatDialogModule} from "@angular/material/dialog";
         AppRoutingModule,
         FormsModule,
         MatDialogModule,
-        HttpClientModule
+        HttpClientModule,
     ],
   providers: [
       {

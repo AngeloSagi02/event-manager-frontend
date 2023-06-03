@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import {Component, Input} from '@angular/core';
 
 @Component({
   selector: 'app-push-button',
@@ -6,5 +6,9 @@ import { Component } from '@angular/core';
   styleUrls: ['./push-button.component.css']
 })
 export class PushButtonComponent {
+  @Input() testoBottone: string;
 
+  constructor() {
+    this.testoBottone="testo da definire";
+  }
 }

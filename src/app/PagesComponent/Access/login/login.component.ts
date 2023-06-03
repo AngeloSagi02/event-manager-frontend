@@ -24,7 +24,14 @@ export class LoginComponent {
   matcher = new MyErrorStateMatcher();
 
 
+    accediClick() {
+        // todo accedi
+    }
 
+    registratiClick() {
+        // todo registrati
+
+    }
 }
 
 class MyErrorStateMatcher implements ErrorStateMatcher {

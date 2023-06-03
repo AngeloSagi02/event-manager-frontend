@@ -4,9 +4,10 @@ import {HttpClient} from "@angular/common/http";
 import {Observable} from "rxjs";
 
 export interface Categoria {
-  id : string,
-  nomeCategoria:string;
+  id : string
+  nomeCategoria: string
 }
+
 
 @Injectable({
   providedIn: 'root'
@@ -21,6 +22,7 @@ export class CategoriaService extends ABSapiService{
     const uri = super.endPoint;
     return this.http.get<Categoria[]>(uri);
   }
+  
 
   public cancellaCategoria(categoria : Categoria):Observable<Object>{
     return this.http.delete(this.endPointAdmin+categoria.id);
