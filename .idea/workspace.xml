@@ -4,39 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="Pulsate registrati fixed">
-      <change afterPath="$PROJECT_DIR$/src/app/_services/import/ComponentHttpExtensionInterface.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_services/import/component-http-extension.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/messageDialog/error-dialog/error-dialog.component.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/messageDialog/error-dialog/error-dialog.component.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/messageDialog/error-dialog/error-dialog.component.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/messageDialog/error-dialog/error-dialog.component.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/pages/adminCategoria/admin-categoria/admin-categoria.component.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/pages/adminCategoria/admin-categoria/admin-categoria.component.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/pages/adminCategoria/admin-categoria/admin-categoria.component.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/pages/adminCategoria/admin-categoria/admin-categoria.component.ts" afterDir="false" />
+    <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="aggiustamenti">
+      <change afterPath="$PROJECT_DIR$/src/app/_services/api/v1/CarPark/cark-park.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/api/v1/CarPark/cark-park.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/api/v1/biglietto/biglietto.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/api/v1/biglietto/biglietto.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/api/v1/recensione/recensione.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/api/v1/recensione/recensione.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/api/v1/utente/utente.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/api/v1/utente/utente.service.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_dao/utente.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/biglietto.service.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/biglietto.service.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/car-park.service.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/car-park.service.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/categoria.service.spec.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/_services/api/v1/categoria/categoria.service.spec.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/categoria.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/_services/api/v1/categoria/categoria.service.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/evento.service.spec.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/_services/api/v1/ABSApiService/absapi.service.spec.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/evento.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/_services/api/v1/ABSApiService/absapi.service.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/immagini-evento.service.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/immagini-evento.service.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/programma-evento.service.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/programma-evento.service.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/recensione.service.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/recensione.service.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/utente.service.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/utente.service.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/app-routing.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app-routing.module.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/app.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.module.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/basicComponent/delete-button/delete-button.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/basicComponent/delete-button/delete-button.component.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/basicComponent/delete-button/delete-button.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/basicComponent/delete-button/delete-button.component.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -168,7 +145,7 @@
       <workItem from="1684866769786" duration="7529000" />
       <workItem from="1684874793527" duration="567000" />
       <workItem from="1684875387134" duration="394000" />
-      <workItem from="1685441182251" duration="13681000" />
+      <workItem from="1685441182251" duration="16202000" />
     </task>
     <task id="LOCAL-00001" summary="creazione del modulo eventi">
       <created>1683367203652</created>
@@ -198,7 +175,14 @@
       <option name="project" value="LOCAL" />
       <updated>1683455275753</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="aggiustamenti">
+      <created>1685471072189</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1685471072189</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -248,7 +232,8 @@
     <MESSAGE value="creazione dei vari moduli" />
     <MESSAGE value="modulo programma" />
     <MESSAGE value="auth" />
-    <option name="LAST_COMMIT_MESSAGE" value="auth" />
+    <MESSAGE value="aggiustamenti" />
+    <option name="LAST_COMMIT_MESSAGE" value="aggiustamenti" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
