@@ -5,15 +5,18 @@ import {RegistrationComponent} from "./PagesComponent/Access/registration/regist
 import {AdminCategoriaComponent} from "./PagesComponent/adminCategoria/admin-categoria/admin-categoria.component";
 import {PageNotFoundComponent} from "./PagesComponent/NotFound/page-not-found/page-not-found.component";
 import {LoginPageComponent} from "./PagesComponent/Access/login-page/login-page.component";
-import {LoginComponent} from "./PagesComponent/Access/login/login.component";
+import {CercaEventoComponent} from "./PagesComponent/CercaEvento/cerca-evento/cerca-evento.component";
+import {LoginAdminPageComponent} from "./PagesComponent/Access/login-admin-page/login-admin-page.component";
+import {ParcheggioComponent} from "./test/parcheggio/parcheggio.component";
 
 const routes: Routes = [
     {path: "", component: LoginPageComponent},
+  {path:"loginAdmin", component:LoginAdminPageComponent},
   {path: "registrazione",component:RegistrationComponent},
-
+  {path: "cercaEvento", component:CercaEventoComponent},
   {path: "deleteComponent", component: DeleteButtonTestingComponent},
-  {path: "registrazione", component: RegistrationComponent},
   {path: "categoriaAdmin" , component:AdminCategoriaComponent},
+  {path: "parcheggio" , component:ParcheggioComponent},
   {path: "**", component: PageNotFoundComponent}
 ];
 

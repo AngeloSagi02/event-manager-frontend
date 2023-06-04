@@ -28,6 +28,13 @@ import {MatDialogModule} from "@angular/material/dialog";
 import { PageNotFoundComponent } from './PagesComponent/NotFound/page-not-found/page-not-found.component';
 import { HeaderComponent } from './PagesComponent/HeaderFooter/header/header.component';
 import { FooterComponent } from './PagesComponent/HeaderFooter/footer/footer.component';
+import { CercaEventoComponent } from './PagesComponent/CercaEvento/cerca-evento/cerca-evento.component';
+import { CategoriaRadioComponent } from './CategoriaElement/categoria-radio/categoria-radio.component';
+import { LoginAdminPageComponent } from './PagesComponent/Access/login-admin-page/login-admin-page.component';
+import { ParcheggioFormComponent } from './userForm/Parcheggi/parcheggio-form/parcheggio-form.component';
+import { MappaGoogleComponent } from './basicComponent/mappa-google/mappa-google.component';
+import {GoogleMapsModule} from "@angular/google-maps";
+import { ParcheggioComponent } from './test/parcheggio/parcheggio.component';
 
 @NgModule({
   declarations: [
@@ -44,6 +51,12 @@ import { FooterComponent } from './PagesComponent/HeaderFooter/footer/footer.com
       PageNotFoundComponent,
       HeaderComponent,
       FooterComponent,
+      CercaEventoComponent,
+      CategoriaRadioComponent,
+      LoginAdminPageComponent,
+      ParcheggioFormComponent,
+      MappaGoogleComponent,
+      ParcheggioComponent,
   ],
     imports: [
         BrowserModule,
@@ -62,6 +75,8 @@ import { FooterComponent } from './PagesComponent/HeaderFooter/footer/footer.com
         FormsModule,
         MatDialogModule,
         HttpClientModule,
+        GoogleMapsModule
+
     ],
   providers: [
       {

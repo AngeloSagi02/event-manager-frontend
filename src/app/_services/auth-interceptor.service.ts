@@ -12,8 +12,15 @@ export class AuthInterceptorService {
 
   intercept(req: HttpRequest<any>, next: HttpHandler): Observable<HttpEvent<any>> {
     // TODO autenticazione admin di prova
-    const username = 'email';
-    const password = 'password';
+
+    console.log("Invio richiesta a " + req.url);
+    console.log("body: ");
+    console.log(req.body)
+
+    const username = localStorage.getItem("username");
+    const password = localStorage.getItem("password");
+
+    if (username && password) {
 
     // Codifica le credenziali in base64
     const encodedCredentials = btoa(`${username}:${password}`);
@@ -23,7 +30,10 @@ export class AuthInterceptorService {
       }
     });
 
-    // Prosegui con la richiesta modificata
-    return next.handle(authRequest);
+      // Prosegui con la richiesta modificata
+      return next.handle(authRequest);
+  } else
+    return next.handle(req);
+
   }
 }

@@ -20,7 +20,8 @@ export interface LoginIn{
   password:string
 }
 export interface LoginOut{
-  idUtente:string
+  id:string
+  userRoles: string[]
 }
 export interface RecoveryPassword{
   email :string
@@ -55,6 +56,19 @@ export class UtenteService extends ABSapiService{
   // todo verificare
   public inviaDatiAccesso(loginData : LoginIn) : Observable<LoginOut>{
     return this.http.post<LoginOut>(this.endPoint, loginData);
+  }
+
+  public isAdmin(loginOut : LoginOut) : boolean{
+    let admin : boolean = false;
+     loginOut.userRoles.find(
+         cat => {
+          if( cat === "ROLE_ADMIN"){
+            admin = true;
+            return;
+          }
+         }
+    )
+    return true;
   }
 
 

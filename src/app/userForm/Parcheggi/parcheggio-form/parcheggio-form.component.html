@@ -1,0 +1,38 @@
+<p>parcheggio-form works!</p>
+
+<div *ngIf="type === TypeParcheggio.NEW"><
+<form class="example-form">
+    <mat-form-field class="example-full-width">
+        <mat-label>dai un nome al Parcheggio</mat-label>
+        <input matInput>
+    </mat-form-field>
+
+    <mat-form-field class="example-full-width">
+        <mat-label>descrizione</mat-label>
+        <textarea matInput></textarea>
+    </mat-form-field>
+
+    <mat-form-field class="example-full-width">
+        <mat-label>costo orario</mat-label>
+        <input matInput>
+    </mat-form-field>
+    <mat-form-field class="example-full-width">
+        <mat-label>orario apertura e chiusura del parcheggio</mat-label>
+        <input matInput>
+    </mat-form-field>
+
+    <section class="example-section">
+        <mat-checkbox class="example-margin">Parcheggio pubblico</mat-checkbox>
+    </section>
+
+    <app-mappa-google  mapId="map"
+                      address="Roma"
+                      [viewAddress]=true
+
+    >
+
+    </app-mappa-google>
+
+
+</form>
+</div>

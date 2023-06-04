@@ -1,8 +1,9 @@
 import {Component, ElementRef} from '@angular/core';
 import {FormControl, FormGroup, FormGroupDirective, NgForm, Validators} from "@angular/forms";
 import {ErrorStateMatcher} from "@angular/material/core";
-import {ApplicationService} from "../../../_services/programServices/application.service";
 import {LoginIn, UtenteService} from "../../../_services/api/v1/utente/utente.service";
+import {Router} from "@angular/router";
+import {ApplicationService} from "../../../_services/programServices/application.service";
 
 @Component({
   selector: 'app-login',
@@ -11,7 +12,11 @@ import {LoginIn, UtenteService} from "../../../_services/api/v1/utente/utente.se
 })
 export class LoginComponent {
 
-    constructor(private elementRef: ElementRef, private user: UtenteService) {}  //BACKGROUND COLOR
+    constructor(private elementRef: ElementRef,
+                private user: UtenteService,
+                private router: Router,
+                private appl : ApplicationService
+    ) {}  //BACKGROUND COLOR
     ngAfterViewInit() {
         this.elementRef.nativeElement.ownerDocument
             .body.style.backgroundColor = '#4EC353';
@@ -34,18 +39,24 @@ export class LoginComponent {
             value => {
                 // se i dati sono corretti
                 console.log("risultato del login" + value);
-                
+                this.appl.setAutenticazione(this.loginAccess.value.email,
+                    this.loginAccess.value.password);
+                this.appl.setIdUtente(value.id);
+                this.router.navigate(["/cercaEvento"]);
             },
+
             error => {
                 // se i dati sono sbagliati
-                this.erroreLogin = "i dati non sono corretti";
+                this.erroreLogin = "i dati di accesso non sono corretti";
+console.log(this.loginAccess);
+                console.log(error);
             })
         // todo accedi
     }
 
     registratiClick() {
         // todo registrati
-
+        this.router.navigate(["/registrazione"]);
     }
 }
 
