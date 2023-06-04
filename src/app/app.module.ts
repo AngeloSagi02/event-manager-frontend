@@ -47,6 +47,8 @@ import { RecensioneListaComponent } from './userForm/Recensione/recensione-lista
 import { RecensioneTestComponent } from './test/recensione-test/recensione-test.component';
 import {MatSliderModule} from "@angular/material/slider";
 import { RecensioneViewComponent } from './userForm/Recensione/recensione-view/recensione-view.component';
+import { ProgrammaEventoViewComponent } from './userForm/ProgrammaEvento/programma-evento-view/programma-evento-view.component';
+import { ProgrammaEventoEditComponent } from './userForm/ProgrammaEvento/programma-evento-edit/programma-evento-edit.component';
 
 @NgModule({
   declarations: [
@@ -80,6 +82,8 @@ import { RecensioneViewComponent } from './userForm/Recensione/recensione-view/r
       RecensioneListaComponent,
       RecensioneTestComponent,
       RecensioneViewComponent,
+      ProgrammaEventoViewComponent,
+      ProgrammaEventoEditComponent,
   ],
     imports: [
         BrowserModule,
