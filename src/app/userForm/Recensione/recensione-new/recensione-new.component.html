@@ -1,0 +1,19 @@
+<p>recensione-new works!</p>
+
+<h2>Lascia una recensione...</h2>
+<p>ti è piaciuto l'evento a cui hai partecipato? lascia una preferenza da 1 a 5</p>
+<mat-slider min="1" max="5" step="1" showTickMarks discrete  >
+    <input matSliderThumb [(value)]="recensioneInput.numeroStelle">
+</mat-slider>
+
+<p>
+<mat-form-field class="example-full-width">
+    <mat-label>Lascia un commento</mat-label>
+    <textarea matInput [(ngModel)]="recensioneInput.testo"></textarea>
+</mat-form-field>
+</p>
+
+<button *ngIf="!this.recensioneInput.id" mat-raised-button color="primary" (click)="salvaRecensione()">Salva recensione!</button>
+<button *ngIf="this.recensioneInput.id"  mat-raised-button color="primary" (click)="modificaRecensione()">Modifica recensione</button>
+<button *ngIf="this.recensioneInput.id" mat-raised-button color="warn" (click)="eliminaRecensione()">Elimina recensione</button>
+

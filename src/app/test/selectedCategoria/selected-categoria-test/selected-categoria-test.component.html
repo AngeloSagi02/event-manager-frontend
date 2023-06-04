@@ -1,0 +1,7 @@
+<p>selected-categoria-test works!</p>
+<form #modulo="ngForm">
+<app-select-categoria [categorie]="test"
+ [(selected)]="categoriaSelezionata"  ></app-select-categoria>
+
+<button (click)="log()">Click</button>
+</form>

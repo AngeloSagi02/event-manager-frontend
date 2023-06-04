@@ -1,0 +1,21 @@
+<p>recensione-lista works!</p>
+<h2>Lista delle recensioni:</h2>
+<mat-expansion-panel *ngFor="let recensione of this.recensioneArray ">
+<!-- todo angelo lista delle recensioni per avviarla: http://localhost:4200/recensioneTest -->
+    <mat-expansion-panel-header>
+        <mat-panel-title>
+            {{recensione.nomeCognome}}
+        </mat-panel-title>
+        <mat-panel-description>
+
+            <mat-icon svgIcon="thumbs-up" aria-hidden="false" aria-label="Example thumbs up SVG icon"></mat-icon>
+        <mat-slider min="1" max="5" step="1" showTickMarks discrete disabled="true" >
+            <input matSliderThumb value="{{recensione.numeroStelle}}">
+        </mat-slider>
+        </mat-panel-description>
+    </mat-expansion-panel-header>
+
+    <ng-template matExpansionPanelContent>
+        <app-recensione-view [recensioneInput]="recensione"></app-recensione-view>
+    </ng-template>
+</mat-expansion-panel>

@@ -6,7 +6,9 @@
     <mat-checkbox id="{{categoria.id}}"
                   [name]="categoria.id"
                   value="false"
-                  ngModel>
+                  ngModel
+                  (change)="cambioCheckbox($event,categoria)"
+    >
         {{categoria.nomeCategoria}}
     </mat-checkbox>
     </p>

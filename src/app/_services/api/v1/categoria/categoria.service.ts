@@ -18,6 +18,8 @@ export class CategoriaService extends ABSapiService{
     super("categoria", "admin/categoria/");
   }
 
+
+
   public getAllCategorie(): Observable<Categoria[]> {
     const uri = super.endPoint;
     return this.http.get<Categoria[]>(uri);
@@ -35,6 +37,4 @@ export class CategoriaService extends ABSapiService{
   public modificaCategoria(categoria: Categoria) : Observable<any>{
     return this.http.put(this.endPointAdmin+this.categoriaId(categoria), categoria);
   }
-
-
 }

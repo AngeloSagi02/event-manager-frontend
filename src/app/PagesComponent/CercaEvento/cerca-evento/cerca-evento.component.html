@@ -11,7 +11,7 @@
             </mat-panel-description>
         </mat-expansion-panel-header>
 
-<app-categoria-radio [categorie]="categorieArray"></app-categoria-radio>
-
+<app-categoria-radio [categorie]="categorieArray" [(selectedCategorie)]="categorieSelectedMap"></app-categoria-radio>
+<button (click)="vai()">Click</button>
     </mat-expansion-panel>
 </mat-accordion>

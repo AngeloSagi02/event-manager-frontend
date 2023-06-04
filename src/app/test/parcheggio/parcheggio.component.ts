@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import {TypeParcheggio} from "../../userForm/Parcheggi/parcheggio-form/parcheggio-form.component";
+import {TypeParcheggio} from "../../userForm/Parcheggi/parcheggio-form-New/parcheggio-form-new.component";
 import {CarkParkService, CarPark} from "../../_services/api/v1/CarPark/cark-park.service";
 
 @Component({

@@ -1,16 +1,16 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { ParcheggioFormComponent } from './parcheggio-form.component';
+import { ParcheggioFormNewComponent } from './parcheggio-form-new.component';
 
 describe('ParcheggioFormComponent', () => {
-  let component: ParcheggioFormComponent;
-  let fixture: ComponentFixture<ParcheggioFormComponent>;
+  let component: ParcheggioFormNewComponent;
+  let fixture: ComponentFixture<ParcheggioFormNewComponent>;
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      declarations: [ParcheggioFormComponent]
+      declarations: [ParcheggioFormNewComponent]
     });
-    fixture = TestBed.createComponent(ParcheggioFormComponent);
+    fixture = TestBed.createComponent(ParcheggioFormNewComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

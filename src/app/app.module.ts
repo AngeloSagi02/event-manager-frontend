@@ -31,11 +31,22 @@ import { FooterComponent } from './PagesComponent/HeaderFooter/footer/footer.com
 import { CercaEventoComponent } from './PagesComponent/CercaEvento/cerca-evento/cerca-evento.component';
 import { CategoriaRadioComponent } from './CategoriaElement/categoria-radio/categoria-radio.component';
 import { LoginAdminPageComponent } from './PagesComponent/Access/login-admin-page/login-admin-page.component';
-import { ParcheggioFormComponent } from './userForm/Parcheggi/parcheggio-form/parcheggio-form.component';
+import { ParcheggioFormNewComponent } from './userForm/Parcheggi/parcheggio-form-New/parcheggio-form-new.component';
 import { MappaGoogleComponent } from './basicComponent/mappa-google/mappa-google.component';
 import {GoogleMapsModule} from "@angular/google-maps";
 import { ParcheggioComponent } from './test/parcheggio/parcheggio.component';
 import { InputLabelComponent } from './basicComponent/input-label/input-label.component';
+import { ParcheggioFormVediComponent } from './userForm/Parcheggi/parcheggio-form-vedi/parcheggio-form-vedi.component';
+import { ParcheggiSelezionaComponent } from './userForm/Parcheggi/parcheggi-seleziona/parcheggi-seleziona.component';
+import { SelectCategoriaComponent } from './userForm/Categoria/select-categoria/select-categoria.component';
+import { MostraCategoriaComponent } from './userForm/Categoria/mostra-categoria/mostra-categoria.component';
+import { SelectRadioCategorieComponent } from './userForm/Categoria/select-radio-categorie/select-radio-categorie.component';
+import { SelectedCategoriaTestComponent } from './test/selectedCategoria/selected-categoria-test/selected-categoria-test.component';
+import { RecensioneNewComponent } from './userForm/Recensione/recensione-new/recensione-new.component';
+import { RecensioneListaComponent } from './userForm/Recensione/recensione-lista/recensione-lista.component';
+import { RecensioneTestComponent } from './test/recensione-test/recensione-test.component';
+import {MatSliderModule} from "@angular/material/slider";
+import { RecensioneViewComponent } from './userForm/Recensione/recensione-view/recensione-view.component';
 
 @NgModule({
   declarations: [
@@ -55,10 +66,20 @@ import { InputLabelComponent } from './basicComponent/input-label/input-label.co
       CercaEventoComponent,
       CategoriaRadioComponent,
       LoginAdminPageComponent,
-      ParcheggioFormComponent,
+      ParcheggioFormNewComponent,
       MappaGoogleComponent,
       ParcheggioComponent,
       InputLabelComponent,
+      ParcheggioFormVediComponent,
+      ParcheggiSelezionaComponent,
+      SelectCategoriaComponent,
+      MostraCategoriaComponent,
+      SelectRadioCategorieComponent,
+      SelectedCategoriaTestComponent,
+      RecensioneNewComponent,
+      RecensioneListaComponent,
+      RecensioneTestComponent,
+      RecensioneViewComponent,
   ],
     imports: [
         BrowserModule,
@@ -77,7 +98,8 @@ import { InputLabelComponent } from './basicComponent/input-label/input-label.co
         FormsModule,
         MatDialogModule,
         HttpClientModule,
-        GoogleMapsModule
+        GoogleMapsModule,
+        MatSliderModule
 
     ],
   providers: [

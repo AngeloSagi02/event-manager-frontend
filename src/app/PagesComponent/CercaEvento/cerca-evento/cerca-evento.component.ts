@@ -8,12 +8,17 @@ import {Categoria, CategoriaService} from "../../../_services/api/v1/categoria/c
 })
 export class CercaEventoComponent {
   categorieArray!: Categoria[];
+  categorieSelectedMap: Map<string, Categoria>;
 
   constructor (private cat: CategoriaService){
+    this.categorieSelectedMap = new Map<string, Categoria>();
     cat.getAllCategorie().subscribe(
         value => {
       this.categorieArray = value;
     })
   }
 
+  vai() {
+    console.log(Array.from(this.categorieSelectedMap.values()));
+  }
 }

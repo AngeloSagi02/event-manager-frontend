@@ -8,11 +8,11 @@ export enum TypeParcheggio {
 }
 
 @Component({
-  selector: 'app-parcheggio-form',
-  templateUrl: './parcheggio-form.component.html',
-  styleUrls: ['./parcheggio-form.component.css']
+  selector: 'app-parcheggio-form-New',
+  templateUrl: './parcheggio-form-new.component.html',
+  styleUrls: ['./parcheggio-form-new.component.css']
 })
-export class ParcheggioFormComponent {
+export class ParcheggioFormNewComponent {
    @Input() type! : TypeParcheggio;
    @Input() parcheggio! : CarPark;
 

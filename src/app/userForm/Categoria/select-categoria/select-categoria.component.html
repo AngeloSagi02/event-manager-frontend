@@ -1,0 +1,12 @@
+<p>select-categoria works!</p>
+<mat-form-field>
+    <mat-label>Seleziona una categoria</mat-label>
+    <mat-select    [(value)]="selected">
+    <p *ngFor="let a of this.categorie">
+
+        <mat-option  (click)="emitSelected()"  [value]="a">{{a.nomeCategoria}}</mat-option>
+    </p>
+    </mat-select>
+
+</mat-form-field>
+<button (click)="vai()">Click dentro</button>

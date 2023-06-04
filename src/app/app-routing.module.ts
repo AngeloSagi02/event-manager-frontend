@@ -8,6 +8,10 @@ import {LoginPageComponent} from "./PagesComponent/Access/login-page/login-page.
 import {CercaEventoComponent} from "./PagesComponent/CercaEvento/cerca-evento/cerca-evento.component";
 import {LoginAdminPageComponent} from "./PagesComponent/Access/login-admin-page/login-admin-page.component";
 import {ParcheggioComponent} from "./test/parcheggio/parcheggio.component";
+import {
+  SelectedCategoriaTestComponent
+} from "./test/selectedCategoria/selected-categoria-test/selected-categoria-test.component";
+import {RecensioneTestComponent} from "./test/recensione-test/recensione-test.component";
 
 const routes: Routes = [
     {path: "", component: LoginPageComponent},
@@ -17,6 +21,8 @@ const routes: Routes = [
   {path: "deleteComponent", component: DeleteButtonTestingComponent},
   {path: "categoriaAdmin" , component:AdminCategoriaComponent},
   {path: "parcheggio" , component:ParcheggioComponent},
+  {path: "selectedCategoria", component:SelectedCategoriaTestComponent},
+  {path: "recensioneTest", component:RecensioneTestComponent},
   {path: "**", component: PageNotFoundComponent}
 ];
 
