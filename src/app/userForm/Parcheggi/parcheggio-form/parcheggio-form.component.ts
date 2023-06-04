@@ -1,4 +1,5 @@
 import {Component, Input} from '@angular/core';
+import {CarPark} from "../../../_services/api/v1/CarPark/cark-park.service";
 export enum TypeParcheggio {
   NEW,
   CHANGE,
@@ -13,9 +14,12 @@ export enum TypeParcheggio {
 })
 export class ParcheggioFormComponent {
    @Input() type! : TypeParcheggio;
-  constructor() {
+   @Input() parcheggio! : CarPark;
 
-  }
 
   protected readonly TypeParcheggio = TypeParcheggio;
+
+  parcheggioInvia() {
+    console.log(this.parcheggio);
+  }
 }

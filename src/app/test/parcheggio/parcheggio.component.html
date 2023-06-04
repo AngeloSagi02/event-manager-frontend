@@ -1,4 +1,7 @@
 <p>parcheggio works!</p>
-<app-parcheggio-form [type]=TypeParcheggio.NEW>
-
+<p *ngFor="let park of this.parcheggio">
+    <app-parcheggio-form [type]=TypeParcheggio.NEW  [parcheggio]="park">
 </app-parcheggio-form>
+
+<button type="button" (click)="invia()"></button>
+</p>

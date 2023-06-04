@@ -35,6 +35,7 @@ import { ParcheggioFormComponent } from './userForm/Parcheggi/parcheggio-form/pa
 import { MappaGoogleComponent } from './basicComponent/mappa-google/mappa-google.component';
 import {GoogleMapsModule} from "@angular/google-maps";
 import { ParcheggioComponent } from './test/parcheggio/parcheggio.component';
+import { InputLabelComponent } from './basicComponent/input-label/input-label.component';
 
 @NgModule({
   declarations: [
@@ -57,6 +58,7 @@ import { ParcheggioComponent } from './test/parcheggio/parcheggio.component';
       ParcheggioFormComponent,
       MappaGoogleComponent,
       ParcheggioComponent,
+      InputLabelComponent,
   ],
     imports: [
         BrowserModule,

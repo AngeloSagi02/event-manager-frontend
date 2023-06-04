@@ -1,4 +1,5 @@
 import {Component, EventEmitter, Input, OnInit} from '@angular/core';
+import {LocationGoogleMaps} from "../../_services/api/v1/location/location.service";
 
 @Component({
   selector: 'app-mappa-google',
@@ -6,14 +7,26 @@ import {Component, EventEmitter, Input, OnInit} from '@angular/core';
   styleUrls: ['./mappa-google.component.css']
 })
 export class MappaGoogleComponent implements OnInit{
-  @Input() mapId! : string ;
+  protected mapId:string = "map"
   @Input() address! : string  ;
   @Input() viewAddress! : boolean;
 
-  private basicPosition = { lat: -25.344, lng: 131.031 };
+  @Input() location! : LocationGoogleMaps
+
+  private basicPosition: LocationGoogleMaps = {
+    lat: -25.344,
+    lng: 131.031 ,
+  };
+
   private map! : google.maps.Map;
   constructor() {
+    if (this.location){
+      this.basicPosition = this.location;
+    }
 
+    //this.mapId = this.generateRandomString(10);
+    console.log(this.mapId);
+    console.log(this.map)
   }
 
   cercaIndirizzo() {
@@ -25,8 +38,15 @@ export class MappaGoogleComponent implements OnInit{
       initMap(this.mapId).then(
           value => {
             this.map = value;
-          }).then();
+          }).then(
+              value => {
+                if (this.location??true){
+                  codeAddress(this.map,this.address);
+                }
+      });
     else console.error("richiesto map id");
+
+
 
   }
 
@@ -66,10 +86,11 @@ console.log(mapId);
   let map = new Map(
       document.getElementById(mapId) as HTMLElement,
       {
-        zoom: 10,
+        zoom: 15,
         center: position,
         mapId: '830b2732edb25c96',
         scrollwheel:false,
+
       }
   );
   return map;

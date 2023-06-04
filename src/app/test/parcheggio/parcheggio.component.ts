@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import {TypeParcheggio} from "../../userForm/Parcheggi/parcheggio-form/parcheggio-form.component";
+import {CarkParkService, CarPark} from "../../_services/api/v1/CarPark/cark-park.service";
 
 @Component({
   selector: 'app-parcheggio',
@@ -9,4 +10,14 @@ import {TypeParcheggio} from "../../userForm/Parcheggi/parcheggio-form/parcheggi
 export class ParcheggioComponent {
 
     protected readonly TypeParcheggio = TypeParcheggio;
+    parcheggio: CarPark[] = [];
+
+    constructor(private car : CarkParkService) {
+
+        this.parcheggio.push(this.car.parcheggioEsempio());
+    }
+
+    invia() {
+        console.log(this.parcheggio);
+    }
 }
