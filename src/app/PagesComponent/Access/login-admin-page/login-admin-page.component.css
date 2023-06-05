@@ -1,7 +1,6 @@
 .form-login {
     margin: 100px;
 }
-
 .full-width {
     width: 100%;
 }
@@ -11,5 +10,9 @@
 }
 .rec-pss{
     align-items: center;
+    text-align: center;
+}
+p{
+    color: red;
     text-align: center;
 }

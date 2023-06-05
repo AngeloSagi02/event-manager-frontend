@@ -16,6 +16,7 @@ import {ProgrammaEventoComponent} from "./test/programma-evento/programma-evento
 import {HomeComponent} from "./test/home/home.component";
 import {TestMainPageComponent} from "./test/test-main-page/test-main-page.component";
 import {ToolboxComponent} from "./basicComponent/Menu/toolbox/toolbox.component";
+import {ErrorDialogComponent} from "./basicComponent/messageDialog/error-dialog/error-dialog.component";
 
 const routes: Routes = [
     {path: "", component: ToolboxComponent},

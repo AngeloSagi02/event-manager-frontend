@@ -1,5 +1,3 @@
-<p>login-admin-page works!</p>
-
 <!-- login -->
 <router-outlet>
     <form class="form-login" [formGroup]="loginAccess">
@@ -28,7 +26,7 @@
         </div>
 
 
-        <!-- todo angelo errorelogin mostra un messaggio quando i dati non sono corretti -->
+        <!-- TODO AGGIUNGERE IL MESSAGGIO DI ERRORE (CSS FATTO) -->
         <p *ngIf="erroreLogin">{{erroreLogin}}</p>
     </form>
 </router-outlet>

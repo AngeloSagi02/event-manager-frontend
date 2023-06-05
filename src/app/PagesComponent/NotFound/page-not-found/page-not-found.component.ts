@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import {HomeComponent} from "../../../test/home/home.component";
 
 @Component({
   selector: 'app-page-not-found',
@@ -7,4 +8,5 @@ import { Component } from '@angular/core';
 })
 export class PageNotFoundComponent {
 
+    protected readonly HomeComponent = HomeComponent;
 }
