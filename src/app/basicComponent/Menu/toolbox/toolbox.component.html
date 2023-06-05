@@ -1,0 +1,29 @@
+<!-- todo angelo se puoi aggiustare colori e spaziatura link http://localhost:4200/maintest-->
+<mat-toolbar *ngIf="this.modalita == ModalitaApplicazione.UTENTE">
+    <button mat-raised-button  color="primary">Cerca Evento</button>
+
+
+    <button mat-button color="primary">Biglietti e prenotazioni</button>
+    <button mat-button color="primary">Recensioni</button>
+    <button mat-button color="primary">Biglietti</button>
+    <span class="example-spacer"></span>
+    <button mat-raised-button color="accent">Modalita` creazione evento</button>
+
+    <button mat-raised-button color="warn">Log Out</button>
+
+
+</mat-toolbar>
+<br>
+<mat-toolbar *ngIf="this.modalita == ModalitaApplicazione.CREATORE || this">
+    <button mat-raised-button  color="primary">Crea evento</button>
+    <button mat-button color="primary">Gestore eventi</button>
+    <button mat-button color="primary">Gestore biglietteria</button>
+    <button mat-button color="primary">Mostra recensioni </button>
+    <button mat-button color="primary">Gestore parcheggi</button>
+    <span class="example-spacer"></span>
+    <button mat-raised-button color="accent">Modalita` utente</button>
+
+    <button mat-raised-button color="warn">Log Out</button>
+
+
+</mat-toolbar>

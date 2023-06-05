@@ -1,4 +1,11 @@
-import { Injectable } from '@angular/core';
+import {Injectable} from '@angular/core';
+
+
+export enum ModalitaApplicazione{
+  UTENTE,
+  CREATORE,
+  ADMIN
+}
 
 @Injectable({
   providedIn: 'root'
@@ -23,6 +30,14 @@ export class ApplicationService {
     localStorage.removeItem("password")
     localStorage.removeItem("user-id");
   }
+
+  setModalita(modalita : ModalitaApplicazione){
+    localStorage.setItem("modalita", modalita.toString());
+  }
+  getModalita(): ModalitaApplicazione {
+    return Number.parseInt(localStorage.getItem("modalita")!);
+  }
+
 
 
 }
