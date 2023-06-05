@@ -14,13 +14,14 @@ import {
 import {RecensioneTestComponent} from "./test/recensione-test/recensione-test.component";
 import {ProgrammaEventoComponent} from "./test/programma-evento/programma-evento.component";
 import {HomeComponent} from "./test/home/home.component";
+import {TestMainPageComponent} from "./test/test-main-page/test-main-page.component";
+import {ToolboxComponent} from "./basicComponent/Menu/toolbox/toolbox.component";
 
 const routes: Routes = [
-    {path: "", component: RegistrationComponent},
-  {path: "login", component: LoginPageComponent},
-  {path:"loginAdmin", component:LoginAdminPageComponent}, //TODO CSS
+    {path: "", component: LoginPageComponent},
+  {path:"loginAdmin", component:LoginAdminPageComponent},
   {path: "registrazione",component:RegistrationComponent},
-  {path: "cercaEvento", component:CercaEventoComponent}, //TODO CSS
+  {path: "cercaEvento", component:CercaEventoComponent},
   {path: "deleteComponent", component: DeleteButtonTestingComponent},
   {path: "categoriaAdmin" , component:AdminCategoriaComponent},
   {path: "parcheggio" , component:ParcheggioComponent},
@@ -28,6 +29,7 @@ const routes: Routes = [
   {path: "selectedCategoria", component:SelectedCategoriaTestComponent},
   {path: "recensioneTest", component:RecensioneTestComponent},
   {path: "programmaTest", component:ProgrammaEventoComponent},
+  {path: "maintest", component:TestMainPageComponent},
   {path: "**", component: PageNotFoundComponent},
 ];
 

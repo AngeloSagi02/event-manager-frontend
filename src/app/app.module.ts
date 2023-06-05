@@ -6,7 +6,7 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import {MatExpansionModule} from "@angular/material/expansion";
 import {MatInputModule} from "@angular/material/input";
 import {FormsModule, ReactiveFormsModule} from "@angular/forms";
-import {MatOptionModule} from "@angular/material/core";
+import {MatNativeDateModule, MatOptionModule} from "@angular/material/core";
 import {MatSelectModule} from "@angular/material/select";
 import {MatButtonModule} from "@angular/material/button";
 import {LoginPageComponent} from "./PagesComponent/Access/login-page/login-page.component";
@@ -52,19 +52,13 @@ import { ProgrammaEventoEditComponent } from './userForm/ProgrammaEvento/program
 import { ProgrammaEventoComponent } from './test/programma-evento/programma-evento.component';
 import {MatStepperModule} from "@angular/material/stepper";
 import { ProgrammaEventoListComponent } from './userForm/ProgrammaEvento/programma-evento-list/programma-evento-list.component';
-import { BigliettoViewComponent } from './userForm/Biglietto/biglietto-view/biglietto-view.component';
-import { BigliettoDeleteComponent } from './userForm/Biglietto/biglietto-delete/biglietto-delete.component';
-import { BigliettoCreaPOSTComponent } from './userForm/Biglietto/biglietto-crea-post/biglietto-crea-post.component';
-import { BigliettoDisponibilitaIdEventoGETComponent } from './userForm/Biglietto/biglietto-disponibilita-id-evento-get/biglietto-disponibilita-id-evento-get.component';
-import { BigliettoPrenotaIdBigliettoPostComponent } from './userForm/Biglietto/biglietto-prenota-id-biglietto-post/biglietto-prenota-id-biglietto-post.component';
-import { BigliettoPrenotaIdBigliettoDELETEComponent } from './userForm/Biglietto/biglietto-prenota-id-biglietto-delete/biglietto-prenota-id-biglietto-delete.component';
-import { BigliettoEventoIdBigliettoDisponibileTrueComponent } from './userForm/Biglietto/biglietto-evento-id-biglietto-disponibile-true/biglietto-evento-id-biglietto-disponibile-true.component';
-import { BigliettoEventoIdBigliettoDisponibileFalseComponent } from './userForm/Biglietto/biglietto-evento-id-biglietto-disponibile-false/biglietto-evento-id-biglietto-disponibile-false.component';
-import { BigliettoEventoIdEventoComponent } from './userForm/Biglietto/biglietto-evento-id-evento/biglietto-evento-id-evento.component';
-import { BigliettoPrenotazioneEventoIdEventoUtenteIdUtenteComponent } from './userForm/Biglietto/biglietto-prenotazione-evento-id-evento-utente-id-utente/biglietto-prenotazione-evento-id-evento-utente-id-utente.component';
+import { ToolboxComponent } from './basicComponent/Menu/toolbox/toolbox.component';
+import {MatToolbarModule} from "@angular/material/toolbar";
+import { TestMainPageComponent } from './test/test-main-page/test-main-page.component';
+import {MatMenuModule} from "@angular/material/menu";
+import {MatFormFieldModule} from "@angular/material/form-field";
 import {MatDatepickerModule} from "@angular/material/datepicker";
-import {MatFormFieldModule} from '@angular/material/form-field';
-import {MatNativeDateModule} from '@angular/material/core';
+
 
 @NgModule({
   declarations: [
@@ -102,16 +96,9 @@ import {MatNativeDateModule} from '@angular/material/core';
       ProgrammaEventoEditComponent,
       ProgrammaEventoComponent,
       ProgrammaEventoListComponent,
-      BigliettoViewComponent,
-      BigliettoDeleteComponent,
-      BigliettoCreaPOSTComponent,
-      BigliettoDisponibilitaIdEventoGETComponent,
-      BigliettoPrenotaIdBigliettoPostComponent,
-      BigliettoPrenotaIdBigliettoDELETEComponent,
-      BigliettoEventoIdBigliettoDisponibileTrueComponent,
-      BigliettoEventoIdBigliettoDisponibileFalseComponent,
-      BigliettoEventoIdEventoComponent,
-      BigliettoPrenotazioneEventoIdEventoUtenteIdUtenteComponent,
+      ToolboxComponent,
+      TestMainPageComponent,
+
   ],
     imports: [
         MatFormFieldModule,
@@ -138,7 +125,7 @@ import {MatNativeDateModule} from '@angular/material/core';
         GoogleMapsModule,
         MatSliderModule,
         MatStepperModule,
-        MatDatepickerModule
+        MatToolbarModule
 
     ],
   providers: [
