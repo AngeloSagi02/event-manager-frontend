@@ -1,29 +1,29 @@
 <!-- todo angelo se puoi aggiustare colori e spaziatura link http://localhost:4200/maintest-->
 <mat-toolbar *ngIf="this.modalita == ModalitaApplicazione.UTENTE">
-    <button mat-raised-button  color="primary">Cerca Evento</button>
+    <button mat-button color="green">Cerca Evento</button>
 
 
-    <button mat-button color="primary">Biglietti e prenotazioni</button>
-    <button mat-button color="primary">Recensioni</button>
-    <button mat-button color="primary">Biglietti</button>
-    <span class="example-spacer"></span>
-    <button mat-button color="primary">Amministra profilo</button>
+    <button mat-button>Biglietti e prenotazioni</button>
+    <button mat-button>Recensioni</button>
+    <button mat-button>Biglietti</button>
+    <span class="spacer"></span>
+    <button mat-button>Amministra profilo</button>
 
-    <button mat-raised-button color="accent" (click)="changeModalita(ModalitaApplicazione.CREATORE)">Modalita` creazione evento</button>
+    <button mat-button class="buttonMargin" color="green" (click)="changeModalita(ModalitaApplicazione.CREATORE)">Modalita` creazione evento</button>
 
     <button mat-raised-button color="warn">Log Out</button>
 
 
 </mat-toolbar>
 <mat-toolbar *ngIf="this.modalita == ModalitaApplicazione.CREATORE ">
-    <button mat-raised-button  color="primary">Crea evento</button>
-    <button mat-button color="primary">Gestore eventi</button>
-    <button mat-button color="primary">Gestore biglietteria</button>
-    <button mat-button color="primary">Mostra recensioni </button>
-    <button mat-button color="primary">Gestore parcheggi</button>
-    <span class="example-spacer"></span>
-    <button mat-raised-button
-            color="accent"
+    <button mat-button  color="green">Crea evento</button>
+    <button mat-button>Gestore eventi</button>
+    <button mat-button>Gestore biglietteria</button>
+    <button mat-button>Mostra recensioni </button>
+    <button mat-button>Gestore parcheggi</button>
+    <span class="spacer"></span>
+    <button mat-button class="buttonMargin"
+            color="green"
     (click)="changeModalita(ModalitaApplicazione.UTENTE)">
         Modalita` utente</button>
 

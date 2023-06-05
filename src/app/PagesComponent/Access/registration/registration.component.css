@@ -4,7 +4,7 @@ h1{
 .rett{
     position: absolute;
     width: 50%;
-    height: 55%;
+    height: auto;
 
     padding: 2rem;
 
