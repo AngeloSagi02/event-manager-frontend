@@ -8,16 +8,8 @@ import {FormBuilder, Validators} from "@angular/forms";
   styleUrls: ['./programma-evento-view.component.css']
 })
 export class ProgrammaEventoViewComponent {
-  @Input() programmaEventoArray! : ProgrammaEvento[]
+ @Input() programmaEvento! : ProgrammaEvento;
 
-  firstFormGroup = this._formBuilder.group({
-    firstCtrl: ['', Validators.required],
-  });
-  secondFormGroup = this._formBuilder.group({
-    secondCtrl: ['', Validators.required],
-  });
-  isLinear = false;
 
-  constructor(private _formBuilder: FormBuilder) {}
 }
-}
+

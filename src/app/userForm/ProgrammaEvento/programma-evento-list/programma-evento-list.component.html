@@ -1,0 +1,19 @@
+<p>programma-evento-list works!</p>
+
+<mat-accordion  multi>
+    <mat-expansion-panel *ngFor="let progEvent of programmaEventoArray; let i = index">
+        <mat-expansion-panel-header>
+            <mat-panel-title>
+                {{progEvent.dataInizioProgramma}}
+            </mat-panel-title>
+            <mat-panel-description>
+
+            </mat-panel-description>
+        </mat-expansion-panel-header>
+        <app-programma-evento-view [programmaEvento]="progEvent"  ></app-programma-evento-view>
+
+    </mat-expansion-panel>
+
+</mat-accordion>
+
+<button (click)="vai()"></button>

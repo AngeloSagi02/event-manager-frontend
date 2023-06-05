@@ -51,6 +51,7 @@ import { ProgrammaEventoViewComponent } from './userForm/ProgrammaEvento/program
 import { ProgrammaEventoEditComponent } from './userForm/ProgrammaEvento/programma-evento-edit/programma-evento-edit.component';
 import { ProgrammaEventoComponent } from './test/programma-evento/programma-evento.component';
 import {MatStepperModule} from "@angular/material/stepper";
+import { ProgrammaEventoListComponent } from './userForm/ProgrammaEvento/programma-evento-list/programma-evento-list.component';
 
 @NgModule({
   declarations: [
@@ -87,6 +88,7 @@ import {MatStepperModule} from "@angular/material/stepper";
       ProgrammaEventoViewComponent,
       ProgrammaEventoEditComponent,
       ProgrammaEventoComponent,
+      ProgrammaEventoListComponent,
   ],
     imports: [
         BrowserModule,
