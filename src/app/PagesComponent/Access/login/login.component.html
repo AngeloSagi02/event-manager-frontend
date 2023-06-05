@@ -22,17 +22,17 @@
         </mat-error>
     </mat-form-field>
 
+    <p *ngIf="erroreLogin">{{erroreLogin}}</p>
+
     <div class="buttonMargin">
-        <button class="full-width" mat-raised-button (click)="accediClick()">Accedi</button>
+        <button class="full-width" color="green-accedi" mat-button (click)="accediClick()">Accedi</button>
     </div>
     <div class="buttonMargin">
-        <button class="full-width" mat-raised-button (click)="registratiClick()">Registrazione</button>
+        <button class="full-width" color="green-reg" mat-button (click)="registratiClick()">Registrazione</button>
     </div>
     <div class="rec-pss">
         <a href=""> Recupero password </a>
     </div>
 
-    <!-- todo angelo errorelogin mostra un messaggio quando i dati non sono corretti -->
-    <p *ngIf="erroreLogin">{{erroreLogin}}</p>
 </form>
 </router-outlet>

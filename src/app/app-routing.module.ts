@@ -17,9 +17,10 @@ import {HomeComponent} from "./test/home/home.component";
 
 const routes: Routes = [
     {path: "", component: RegistrationComponent},
-  {path:"loginAdmin", component:LoginAdminPageComponent},
+  {path: "login", component: LoginPageComponent},
+  {path:"loginAdmin", component:LoginAdminPageComponent}, //TODO CSS
   {path: "registrazione",component:RegistrationComponent},
-  {path: "cercaEvento", component:CercaEventoComponent},
+  {path: "cercaEvento", component:CercaEventoComponent}, //TODO CSS
   {path: "deleteComponent", component: DeleteButtonTestingComponent},
   {path: "categoriaAdmin" , component:AdminCategoriaComponent},
   {path: "parcheggio" , component:ParcheggioComponent},
