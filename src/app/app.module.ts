@@ -6,7 +6,7 @@ import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import {MatExpansionModule} from "@angular/material/expansion";
 import {MatInputModule} from "@angular/material/input";
 import {FormsModule, ReactiveFormsModule} from "@angular/forms";
-import {MatOptionModule} from "@angular/material/core";
+import {MatNativeDateModule, MatOptionModule} from "@angular/material/core";
 import {MatSelectModule} from "@angular/material/select";
 import {MatButtonModule} from "@angular/material/button";
 import {LoginPageComponent} from "./PagesComponent/Access/login-page/login-page.component";
@@ -56,6 +56,8 @@ import { ToolboxComponent } from './basicComponent/Menu/toolbox/toolbox.componen
 import {MatToolbarModule} from "@angular/material/toolbar";
 import { TestMainPageComponent } from './test/test-main-page/test-main-page.component';
 import {MatMenuModule} from "@angular/material/menu";
+import {MatFormFieldModule} from "@angular/material/form-field";
+import {MatDatepickerModule} from "@angular/material/datepicker";
 
 
 @NgModule({
@@ -99,7 +101,12 @@ import {MatMenuModule} from "@angular/material/menu";
 
   ],
     imports: [
+        MatFormFieldModule,
+        MatInputModule,
+        MatDatepickerModule,
+        MatNativeDateModule,
         BrowserModule,
+        BrowserAnimationsModule,
         MatIconModule,
         BrowserAnimationsModule,
         MatExpansionModule,
@@ -117,9 +124,7 @@ import {MatMenuModule} from "@angular/material/menu";
         HttpClientModule,
         GoogleMapsModule,
         MatSliderModule,
-        MatStepperModule,
-        MatToolbarModule,
-        MatMenuModule
+        MatStepperModule
 
     ],
   providers: [

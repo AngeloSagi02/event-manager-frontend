@@ -18,7 +18,7 @@ import {TestMainPageComponent} from "./test/test-main-page/test-main-page.compon
 import {ToolboxComponent} from "./basicComponent/Menu/toolbox/toolbox.component";
 
 const routes: Routes = [
-    {path: "", component: LoginPageComponent},
+    {path: "", component: RegistrationComponent},
   {path:"loginAdmin", component:LoginAdminPageComponent},
   {path: "registrazione",component:RegistrationComponent},
   {path: "cercaEvento", component:CercaEventoComponent},
