@@ -8,7 +8,7 @@ import {ApplicationService, ModalitaApplicazione} from "../../../_services/progr
   styleUrls: ['./toolbox.component.css']
 })
 export class ToolboxComponent {
-  protected modalita : ModalitaApplicazione;
+  protected modalita! : ModalitaApplicazione;
 
   constructor(private app : ApplicationService) {
 
@@ -18,9 +18,17 @@ export class ToolboxComponent {
 
 
     // fine test
-    this.modalita = app.getModalita();
+    this.getModalita();
 
+  }
+  getModalita(){
+    this.modalita=this.app.getModalita();
   }
 
   protected readonly ModalitaApplicazione = ModalitaApplicazione;
+
+  changeModalita(modalita: ModalitaApplicazione) {
+    this.app.setModalita(modalita);
+    this.getModalita();
+  }
 }

@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import {ApplicationService, ModalitaApplicazione} from "../../_services/programServices/application.service";
 
 @Component({
   selector: 'app-test-main-page',
@@ -7,4 +8,8 @@ import { Component } from '@angular/core';
 })
 export class TestMainPageComponent {
 
+constructor(app : ApplicationService) {
+  app.setModalita(ModalitaApplicazione.UTENTE);
+
+ }
 }
