@@ -13,6 +13,7 @@ import {
 } from "./test/selectedCategoria/selected-categoria-test/selected-categoria-test.component";
 import {RecensioneTestComponent} from "./test/recensione-test/recensione-test.component";
 import {ProgrammaEventoComponent} from "./test/programma-evento/programma-evento.component";
+import {HomeComponent} from "./test/home/home.component";
 
 const routes: Routes = [
     {path: "", component: LoginPageComponent},
@@ -22,6 +23,7 @@ const routes: Routes = [
   {path: "deleteComponent", component: DeleteButtonTestingComponent},
   {path: "categoriaAdmin" , component:AdminCategoriaComponent},
   {path: "parcheggio" , component:ParcheggioComponent},
+  {path: "home" , component: HomeComponent},
   {path: "selectedCategoria", component:SelectedCategoriaTestComponent},
   {path: "recensioneTest", component:RecensioneTestComponent},
   {path: "programmaTest", component:ProgrammaEventoComponent},

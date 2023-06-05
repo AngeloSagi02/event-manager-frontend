@@ -1,0 +1,53 @@
+.header-bar{
+    position: static;
+    display: flex;
+    padding:2rem;
+}
+.header-33{
+    width: 33%;
+    text-align: center;
+    align-self: center;
+}
+
+.search-form{
+    width: 80%;
+}
+
+.single-button{
+    margin: 30px;
+
+}
+.dx-button{
+    top: -7px;
+    position: relative;
+    width: 34%;
+    display: flex;
+    justify-content: flex-end;
+    padding-left: 30px;
+    text-align: center;
+    align-self: center;
+}
+
+h1{
+    width: 259px;
+    height: 47px;
+    left: 50px;
+    top: 69px;
+
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 55px;
+    line-height: 24px;
+
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.5px;
+
+    color: #4eb62a;
+}
+
+.mat-green-button{
+    background-color: #29962E;
+    color: #FFFFFF;
+}
