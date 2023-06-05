@@ -52,6 +52,16 @@ import { ProgrammaEventoEditComponent } from './userForm/ProgrammaEvento/program
 import { ProgrammaEventoComponent } from './test/programma-evento/programma-evento.component';
 import {MatStepperModule} from "@angular/material/stepper";
 import { ProgrammaEventoListComponent } from './userForm/ProgrammaEvento/programma-evento-list/programma-evento-list.component';
+import { BigliettoViewComponent } from './userForm/Biglietto/biglietto-view/biglietto-view.component';
+import { BigliettoDeleteComponent } from './userForm/Biglietto/biglietto-delete/biglietto-delete.component';
+import { BigliettoCreaPOSTComponent } from './userForm/Biglietto/biglietto-crea-post/biglietto-crea-post.component';
+import { BigliettoDisponibilitaIdEventoGETComponent } from './userForm/Biglietto/biglietto-disponibilita-id-evento-get/biglietto-disponibilita-id-evento-get.component';
+import { BigliettoPrenotaIdBigliettoPostComponent } from './userForm/Biglietto/biglietto-prenota-id-biglietto-post/biglietto-prenota-id-biglietto-post.component';
+import { BigliettoPrenotaIdBigliettoDELETEComponent } from './userForm/Biglietto/biglietto-prenota-id-biglietto-delete/biglietto-prenota-id-biglietto-delete.component';
+import { BigliettoEventoIdBigliettoDisponibileTrueComponent } from './userForm/Biglietto/biglietto-evento-id-biglietto-disponibile-true/biglietto-evento-id-biglietto-disponibile-true.component';
+import { BigliettoEventoIdBigliettoDisponibileFalseComponent } from './userForm/Biglietto/biglietto-evento-id-biglietto-disponibile-false/biglietto-evento-id-biglietto-disponibile-false.component';
+import { BigliettoEventoIdEventoComponent } from './userForm/Biglietto/biglietto-evento-id-evento/biglietto-evento-id-evento.component';
+import { BigliettoPrenotazioneEventoIdEventoUtenteIdUtenteComponent } from './userForm/Biglietto/biglietto-prenotazione-evento-id-evento-utente-id-utente/biglietto-prenotazione-evento-id-evento-utente-id-utente.component';
 
 @NgModule({
   declarations: [
@@ -89,6 +99,16 @@ import { ProgrammaEventoListComponent } from './userForm/ProgrammaEvento/program
       ProgrammaEventoEditComponent,
       ProgrammaEventoComponent,
       ProgrammaEventoListComponent,
+      BigliettoViewComponent,
+      BigliettoDeleteComponent,
+      BigliettoCreaPOSTComponent,
+      BigliettoDisponibilitaIdEventoGETComponent,
+      BigliettoPrenotaIdBigliettoPostComponent,
+      BigliettoPrenotaIdBigliettoDELETEComponent,
+      BigliettoEventoIdBigliettoDisponibileTrueComponent,
+      BigliettoEventoIdBigliettoDisponibileFalseComponent,
+      BigliettoEventoIdEventoComponent,
+      BigliettoPrenotazioneEventoIdEventoUtenteIdUtenteComponent,
   ],
     imports: [
         BrowserModule,
