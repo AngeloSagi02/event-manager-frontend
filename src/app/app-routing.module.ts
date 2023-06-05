@@ -19,6 +19,7 @@ import {ToolboxComponent} from "./basicComponent/Menu/toolbox/toolbox.component"
 
 const routes: Routes = [
     {path: "", component: LoginPageComponent},
+  {path: "login", component: LoginPageComponent},
   {path:"loginAdmin", component:LoginAdminPageComponent},
   {path: "registrazione",component:RegistrationComponent},
   {path: "cercaEvento", component:CercaEventoComponent},
