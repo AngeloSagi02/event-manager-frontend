@@ -12,6 +12,7 @@ import {
   SelectedCategoriaTestComponent
 } from "./test/selectedCategoria/selected-categoria-test/selected-categoria-test.component";
 import {RecensioneTestComponent} from "./test/recensione-test/recensione-test.component";
+import {ProgrammaEventoComponent} from "./test/programma-evento/programma-evento.component";
 
 const routes: Routes = [
     {path: "", component: LoginPageComponent},
@@ -23,7 +24,8 @@ const routes: Routes = [
   {path: "parcheggio" , component:ParcheggioComponent},
   {path: "selectedCategoria", component:SelectedCategoriaTestComponent},
   {path: "recensioneTest", component:RecensioneTestComponent},
-  {path: "**", component: PageNotFoundComponent}
+  {path: "programmaTest", component:ProgrammaEventoComponent},
+  {path: "**", component: PageNotFoundComponent},
 ];
 
 @NgModule({

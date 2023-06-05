@@ -1,1 +1,19 @@
 <p>programma-evento-view works!</p>
+
+<mat-accordion  multi>
+    <mat-expansion-panel *ngFor="let progEvent of programmaEventoArray; let i = index">
+        <mat-expansion-panel-header>
+            <mat-panel-title>
+               {{progEvent.dataInizioProgramma}}
+            </mat-panel-title>
+            <mat-panel-description>
+
+
+            </mat-panel-description>
+        </mat-expansion-panel-header>
+        <h3>Durata dell'evento previsto:</h3>
+        <div>{{progEvent.durata}}</div>
+
+    </mat-expansion-panel>
+
+</mat-accordion>

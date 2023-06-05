@@ -49,6 +49,8 @@ import {MatSliderModule} from "@angular/material/slider";
 import { RecensioneViewComponent } from './userForm/Recensione/recensione-view/recensione-view.component';
 import { ProgrammaEventoViewComponent } from './userForm/ProgrammaEvento/programma-evento-view/programma-evento-view.component';
 import { ProgrammaEventoEditComponent } from './userForm/ProgrammaEvento/programma-evento-edit/programma-evento-edit.component';
+import { ProgrammaEventoComponent } from './test/programma-evento/programma-evento.component';
+import {MatStepperModule} from "@angular/material/stepper";
 
 @NgModule({
   declarations: [
@@ -84,6 +86,7 @@ import { ProgrammaEventoEditComponent } from './userForm/ProgrammaEvento/program
       RecensioneViewComponent,
       ProgrammaEventoViewComponent,
       ProgrammaEventoEditComponent,
+      ProgrammaEventoComponent,
   ],
     imports: [
         BrowserModule,
@@ -103,7 +106,8 @@ import { ProgrammaEventoEditComponent } from './userForm/ProgrammaEvento/program
         MatDialogModule,
         HttpClientModule,
         GoogleMapsModule,
-        MatSliderModule
+        MatSliderModule,
+        MatStepperModule
 
     ],
   providers: [
