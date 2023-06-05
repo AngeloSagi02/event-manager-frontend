@@ -4,59 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/Menu/toolbox/toolbox.component.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/Menu/toolbox/toolbox.component.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/basicComponent/Menu/toolbox/toolbox.component.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/test/test-main-page/test-main-page.component.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/test/test-main-page/test-main-page.component.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/test/test-main-page/test-main-page.component.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/api/v1/utente/utente.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/_services/api/v1/utente/utente.service.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_services/programServices/application.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/_services/programServices/application.service.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/app-routing.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app-routing.module.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/app.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.module.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-crea-post/biglietto-crea-post.component.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/basicComponent/Menu/toolbox/toolbox.component.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-crea-post/biglietto-crea-post.component.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-crea-post/biglietto-crea-post.component.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-crea-post/biglietto-crea-post.component.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-delete/biglietto-delete.component.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/test/test-main-page/test-main-page.component.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-delete/biglietto-delete.component.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-delete/biglietto-delete.component.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-delete/biglietto-delete.component.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-disponibilita-id-evento-get/biglietto-disponibilita-id-evento-get.component.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-disponibilita-id-evento-get/biglietto-disponibilita-id-evento-get.component.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-disponibilita-id-evento-get/biglietto-disponibilita-id-evento-get.component.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-disponibilita-id-evento-get/biglietto-disponibilita-id-evento-get.component.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-evento-id-biglietto-disponibile-false/biglietto-evento-id-biglietto-disponibile-false.component.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-evento-id-biglietto-disponibile-false/biglietto-evento-id-biglietto-disponibile-false.component.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-evento-id-biglietto-disponibile-false/biglietto-evento-id-biglietto-disponibile-false.component.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-evento-id-biglietto-disponibile-false/biglietto-evento-id-biglietto-disponibile-false.component.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-evento-id-biglietto-disponibile-true/biglietto-evento-id-biglietto-disponibile-true.component.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-evento-id-biglietto-disponibile-true/biglietto-evento-id-biglietto-disponibile-true.component.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-evento-id-biglietto-disponibile-true/biglietto-evento-id-biglietto-disponibile-true.component.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-evento-id-biglietto-disponibile-true/biglietto-evento-id-biglietto-disponibile-true.component.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-evento-id-evento/biglietto-evento-id-evento.component.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-evento-id-evento/biglietto-evento-id-evento.component.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-evento-id-evento/biglietto-evento-id-evento.component.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-evento-id-evento/biglietto-evento-id-evento.component.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-prenota-id-biglietto-delete/biglietto-prenota-id-biglietto-delete.component.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-prenota-id-biglietto-delete/biglietto-prenota-id-biglietto-delete.component.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-prenota-id-biglietto-delete/biglietto-prenota-id-biglietto-delete.component.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-prenota-id-biglietto-delete/biglietto-prenota-id-biglietto-delete.component.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-prenota-id-biglietto-post/biglietto-prenota-id-biglietto-post.component.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-prenota-id-biglietto-post/biglietto-prenota-id-biglietto-post.component.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-prenota-id-biglietto-post/biglietto-prenota-id-biglietto-post.component.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-prenota-id-biglietto-post/biglietto-prenota-id-biglietto-post.component.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-prenotazione-evento-id-evento-utente-id-utente/biglietto-prenotazione-evento-id-evento-utente-id-utente.component.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-prenotazione-evento-id-evento-utente-id-utente/biglietto-prenotazione-evento-id-evento-utente-id-utente.component.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-prenotazione-evento-id-evento-utente-id-utente/biglietto-prenotazione-evento-id-evento-utente-id-utente.component.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-prenotazione-evento-id-evento-utente-id-utente/biglietto-prenotazione-evento-id-evento-utente-id-utente.component.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-view/biglietto-view.component.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-view/biglietto-view.component.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-view/biglietto-view.component.spec.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/userForm/Biglietto/biglietto-view/biglietto-view.component.ts" beforeDir="false" />
-    </list>
+    <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="aggiunte" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -194,7 +142,7 @@
       <workItem from="1685882074510" duration="8101000" />
       <workItem from="1685891902062" duration="18980000" />
       <workItem from="1685951408882" duration="852000" />
-      <workItem from="1685976866992" duration="4784000" />
+      <workItem from="1685976866992" duration="5085000" />
     </task>
     <task id="LOCAL-00001" summary="creazione del modulo eventi">
       <created>1683367203652</created>
@@ -280,7 +228,14 @@
       <option name="project" value="LOCAL" />
       <updated>1685951641153</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="aggiunte">
+      <created>1685983402978</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1685983402978</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

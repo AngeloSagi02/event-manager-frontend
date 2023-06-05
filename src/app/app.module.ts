@@ -124,7 +124,8 @@ import {MatDatepickerModule} from "@angular/material/datepicker";
         HttpClientModule,
         GoogleMapsModule,
         MatSliderModule,
-        MatStepperModule
+        MatStepperModule,
+        MatToolbarModule
 
     ],
   providers: [
