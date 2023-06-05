@@ -1,4 +1,8 @@
 import { Injectable } from '@angular/core';
+import {HttpClient} from "@angular/common/http";
+import {Categoria} from "../categoria/categoria.service";
+import {ABSapiService} from "../ABSApiService/absapi.service";
+import {Observable} from "rxjs";
 
 export interface Biglietto {
   id: string;
@@ -33,7 +37,24 @@ export interface ModificaBiglietto{
 @Injectable({
   providedIn: 'root'
 })
-export class BigliettoService {
+export class BigliettoService extends ABSapiService{
 
-  constructor() { }
-}
+  constructor(private http: HttpClient) {
+    super("biglietto" , "admin/biglietto");
+  }
+  public getBiglietto(biglietto: Biglietto): Observable <Biglietto> {
+    const uri = this.endPoint;
+    return this.http.get<Biglietto>(uri + biglietto.id);
+  }
+
+  public cancellaBiglietto(biglietto: Biglietto) : Observable<Object>{
+    return this.http.delete(this.endPoint+ biglietto.id);
+  }
+  public cancellaBigliettoAdmin(biglietto: Biglietto) : Observable<Object>{
+    return this.http.delete(this.endPointAdmin+ biglietto.id);
+  }
+
+  public modificaBiglietto(biglietto: Biglietto) : Observable<any>{
+    return this.http.put(this.endPointAdmin+biglietto.id, biglietto);
+  }
+ }

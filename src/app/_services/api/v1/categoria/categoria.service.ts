@@ -18,8 +18,6 @@ export class CategoriaService extends ABSapiService{
     super("categoria", "admin/categoria/");
   }
 
-
-
   public getAllCategorie(): Observable<Categoria[]> {
     const uri = super.endPoint;
     return this.http.get<Categoria[]>(uri);

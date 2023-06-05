@@ -12,8 +12,7 @@ export class LoginPageComponent {
 
   loginAccess: FormGroup = new FormGroup(
       {
-        email: new FormControl('', [Validators.email, Validators.required ])
-        ,
+        email: new FormControl('', [Validators.email, Validators.required ]),
         password: new FormControl('', [Validators.required, Validators.min(3)])
       })
   matcher = new MyErrorStateMatcher();
