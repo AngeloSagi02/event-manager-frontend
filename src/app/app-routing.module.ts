@@ -16,7 +16,7 @@ import {ProgrammaEventoComponent} from "./test/programma-evento/programma-evento
 import {HomeComponent} from "./test/home/home.component";
 
 const routes: Routes = [
-    {path: "", component: LoginPageComponent},
+    {path: "", component: RegistrationComponent},
   {path:"loginAdmin", component:LoginAdminPageComponent},
   {path: "registrazione",component:RegistrationComponent},
   {path: "cercaEvento", component:CercaEventoComponent},

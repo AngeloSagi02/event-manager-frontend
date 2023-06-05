@@ -1,8 +1,10 @@
-
+h1{
+    margin: 15px;
+}
 .rett{
     position: absolute;
-    width: 65%;
-    height: 75%;
+    width: 50%;
+    height: 55%;
 
     padding: 2rem;
 
@@ -16,24 +18,9 @@
 
 }
 
-.rett-sx{
-    width: 43%;
-    height: 75%;
-
-    float: right;
-
-    padding: 15px 20px;
-
-    background: rgba(70, 178, 74, 0.5);
-    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-    border-radius: 25px;
-}
-
-.rett-dx{
-    width: 43%;
-    height: 75%;
-
-    float: left;
+.rett-int{
+    width: auto;
+    height: auto;
 
     padding: 15px 20px;
 
@@ -46,15 +33,34 @@
     margin: 100px;
 }
 
-.full-width {
-    width: 100%;
+.input-format{
+    width: 80%;
+    margin: 15px;
+}
+.mid-input-l{
+    width: 60%;
+    margin: 15px;
 }
 
-.buttonPos{
-    width: 20%;
-    position: absolute;
-    left:50%;
-    transform:translate(-50%,-50%);
+.mid-input-r{
+    width: 30%;
 
-    bottom: 7%;
+}
+
+.name-surname{
+    display: flex;
+}
+.buttonPos{
+    height: 6rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mat-green-button{
+    background-color: #46B24A;
+}
+
+.button-reg{
+    width: 25%;
 }

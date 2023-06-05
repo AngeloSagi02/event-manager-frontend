@@ -62,6 +62,9 @@ import { BigliettoEventoIdBigliettoDisponibileTrueComponent } from './userForm/B
 import { BigliettoEventoIdBigliettoDisponibileFalseComponent } from './userForm/Biglietto/biglietto-evento-id-biglietto-disponibile-false/biglietto-evento-id-biglietto-disponibile-false.component';
 import { BigliettoEventoIdEventoComponent } from './userForm/Biglietto/biglietto-evento-id-evento/biglietto-evento-id-evento.component';
 import { BigliettoPrenotazioneEventoIdEventoUtenteIdUtenteComponent } from './userForm/Biglietto/biglietto-prenotazione-evento-id-evento-utente-id-utente/biglietto-prenotazione-evento-id-evento-utente-id-utente.component';
+import {MatDatepickerModule} from "@angular/material/datepicker";
+import {MatFormFieldModule} from '@angular/material/form-field';
+import {MatNativeDateModule} from '@angular/material/core';
 
 @NgModule({
   declarations: [
@@ -111,7 +114,12 @@ import { BigliettoPrenotazioneEventoIdEventoUtenteIdUtenteComponent } from './us
       BigliettoPrenotazioneEventoIdEventoUtenteIdUtenteComponent,
   ],
     imports: [
+        MatFormFieldModule,
+        MatInputModule,
+        MatDatepickerModule,
+        MatNativeDateModule,
         BrowserModule,
+        BrowserAnimationsModule,
         MatIconModule,
         BrowserAnimationsModule,
         MatExpansionModule,
@@ -129,7 +137,8 @@ import { BigliettoPrenotazioneEventoIdEventoUtenteIdUtenteComponent } from './us
         HttpClientModule,
         GoogleMapsModule,
         MatSliderModule,
-        MatStepperModule
+        MatStepperModule,
+        MatDatepickerModule
 
     ],
   providers: [

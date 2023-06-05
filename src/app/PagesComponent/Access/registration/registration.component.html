@@ -1,44 +1,59 @@
 
 <!-- Registrazione -->
 
-
-<form class="form-registration"   >
+<form class="form-registration">
     <div class="rett">
-        <div class="rett-dx">
+        <div class="rett-int">
             <h1>REGISTRAZIONE</h1>
-            <mat-form-field class="full-width">
-                <mat-label>Nome</mat-label>
-                <input  type="" matInput  required>
+            <div class="name-surname">
+                <mat-form-field class="input-format">
+                    <mat-label>Nome</mat-label>
+                    <input  type="" matInput  required>
+                    <mat-hint></mat-hint>
+                </mat-form-field>
+                <mat-form-field class="input-format">
+                    <mat-label>Cognome</mat-label>
+                    <input  type="" matInput  required>
+                    <mat-hint></mat-hint>
+                </mat-form-field>
+            </div>
+            <mat-form-field class="mid-input-l">
+                <mat-label>Email</mat-label>
+                <input  type="email" matInput  required>
                 <mat-hint></mat-hint>
             </mat-form-field>
-            <mat-form-field class="full-width">
-                <mat-label>Cognome</mat-label>
-                <input  type="" matInput  required>
-                <mat-hint></mat-hint>
-            </mat-form-field>
-            <!-- DA INSERIRE PICK DATE-->
-            <mat-form-field class="full-width">
+
+            <!-- DA INSERIRE PICK DATE
+            <mat-form-field class="mid-input-r">
                 <mat-label>Data di Nascita</mat-label>
                 <input  type="" matInput  required>
                 <mat-hint></mat-hint>
+            </mat-form-field >
+            -->
+            <!-- TODO va creata una funzione per il date picker-->
+            <mat-form-field class="mid-input-r">
+                <mat-label>Choose a date</mat-label>
+                <input matInput>
+                <mat-hint>MM/DD/YYYY</mat-hint>
+                <mat-datepicker-toggle matIconSuffix></mat-datepicker-toggle>
+
+                <mat-datepicker></mat-datepicker>
             </mat-form-field>
-            <mat-form-field class="full-width">
+
+            <mat-form-field class="mid-input-l">
                 <mat-label>Username</mat-label>
                 <input  type="" matInput  required>
                 <mat-hint></mat-hint>
             </mat-form-field>
-            <mat-form-field class="full-width">
-                <mat-label>Email</mat-label>
-                <input  type="email" matInput  required>
-                <mat-hint></mat-hint>
-                </mat-form-field>
-            <mat-form-field class="full-width">
-                <input matInput placeholder="Password" type="password"  required>
+
+            <mat-form-field class="mid-input-r">
+                <mat-label>Password</mat-label>
+                <input matInput type="password"  required>
             </mat-form-field>
         </div>
 
         <div class="buttonPos">
-            <button class="full-width " mat-raised-button>Registrati</button>
+            <button mat-button class="button-reg" color="green-button">Registrati</button>
         </div>
     </div>
 
