@@ -1,13 +1,13 @@
 import { TestBed } from '@angular/core/testing';
 
-import { EventiService } from './eventi.service';
+import { DeletaEventiService } from './deleta-eventi.service';
 
-describe('EventiService', () => {
-  let service: EventiService;
+describe('DeletaEventiService', () => {
+  let service: DeletaEventiService;
 
   beforeEach(() => {
     TestBed.configureTestingModule({});
-    service = TestBed.inject(EventiService);
+    service = TestBed.inject(DeletaEventiService);
   });
 
   it('should be created', () => {

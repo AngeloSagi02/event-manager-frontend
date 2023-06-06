@@ -63,6 +63,8 @@ import { EventiListBoxComponent } from './Home/home/eventi-list-box/eventi-list-
 import { MappaComponent } from './Home/home/mappa/mappa.component';
 import {MatCardModule} from "@angular/material/card";
 import { InitComponent } from './Init/init/init.component';
+import { EventoNewComponent } from './userForm/Evento/evento-new/evento-new.component';
+import { EventoPageComponent } from './userForm/Evento/evento-page/evento-page.component';
 
 
 @NgModule({
@@ -107,6 +109,8 @@ import { InitComponent } from './Init/init/init.component';
       EventiListBoxComponent,
       MappaComponent,
       InitComponent,
+      EventoNewComponent,
+      EventoPageComponent,
 
   ],
     imports: [

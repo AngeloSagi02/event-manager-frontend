@@ -1,13 +1,13 @@
 import { TestBed } from '@angular/core/testing';
 
-import { DataServicesService } from './data-services.service';
+import { GetEventiService } from './get-eventi.service';
 
-describe('DataServicesService', () => {
-  let service: DataServicesService;
+describe('GetEventiService', () => {
+  let service: GetEventiService;
 
   beforeEach(() => {
     TestBed.configureTestingModule({});
-    service = TestBed.inject(DataServicesService);
+    service = TestBed.inject(GetEventiService);
   });
 
   it('should be created', () => {

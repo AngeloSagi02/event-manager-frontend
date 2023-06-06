@@ -5,6 +5,8 @@ import {PageNotFoundComponent} from "./PagesComponent/NotFound/page-not-found/pa
 import {LoginPageComponent} from "./PagesComponent/Access/login-page/login-page.component";
 import {HomeComponent} from "./Home/home/home.component";
 import {InitComponent} from "./Init/init/init.component";
+import {EventoNewComponent} from "./userForm/Evento/evento-new/evento-new.component";
+import {EventoPageComponent} from "./userForm/Evento/evento-page/evento-page.component";
 
 const routes: Routes = [
     {path: "", component: LoginPageComponent},
@@ -13,6 +15,10 @@ const routes: Routes = [
   {
     path: "home", // homepage
     component: HomeComponent,// home page
+  },
+  {path :"evento", component:EventoPageComponent,
+    children: [
+        {path:"new", component:EventoNewComponent}]
   },
   {path: "init", component:InitComponent},
   {path: "**", component: PageNotFoundComponent},

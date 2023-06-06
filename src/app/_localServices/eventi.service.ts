@@ -1,4 +1,6 @@
 import {LocationGoogleMaps} from "../_services/api/v1/location/location.service";
+import {HttpClient} from "@angular/common/http";
+import {Inject} from "@angular/core";
 
 
 export interface Evento {
@@ -27,6 +29,11 @@ export class EventiManager {
     lat: 41.1291,
     lng: 14.7815,
   };
+
+
+
+
+
 
   constructor() {
     this.eventoIdMap = new Map<String, Evento>();
@@ -309,5 +316,7 @@ export class EventiManager {
     console.log("categoriaEventoMap:");
     console.log(this.categoriaEventoMap);
   }
+
+
 
 }

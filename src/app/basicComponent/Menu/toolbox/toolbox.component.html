@@ -13,7 +13,7 @@
 </mat-toolbar>
 
 <mat-toolbar *ngIf="this.modalita == ModalitaApplicazione.CREATORE ">
-    <button mat-button  color="green">Crea evento</button>
+    <button mat-button [routerLink]="['/evento','new']" color="green">Crea evento</button>
     <button mat-button>Gestore eventi</button>
     <button mat-button>Gestore biglietteria</button>
     <button mat-button>Mostra recensioni </button>
