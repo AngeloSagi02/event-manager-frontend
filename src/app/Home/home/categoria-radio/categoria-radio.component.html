@@ -1,0 +1,16 @@
+<form #categoriaRadio="ngForm"  >
+<section class="example-section" >
+    <h4>Select le categorie:</h4>
+    <p *ngFor="let categoria of catString; index as i ">
+    <mat-checkbox [id]="categoria"
+                  [name]="categoria"
+                  value="false"
+                  ngModel
+                  (change)="cambioCheckbox($event,categoria)"
+    >
+        {{categoria}}
+    </mat-checkbox>
+    </p>
+</section>
+
+</form>

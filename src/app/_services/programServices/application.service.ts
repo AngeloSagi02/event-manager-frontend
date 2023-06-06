@@ -38,6 +38,32 @@ export class ApplicationService {
     return Number.parseInt(localStorage.getItem("modalita")!);
   }
 
+  setValidAccess(){
+    localStorage.setItem("validAccess","1");
+  }
+  getValidAccess(): boolean{
+    return localStorage.getItem("validAccess") === "1";
+
+  }
+
+  saveData(key :string ,data : any){
+    const serializedData = JSON.stringify(data);
+
+    // Salva i dati nella cache
+    localStorage.setItem(key, serializedData);
+  }
+
+  getData(key:string){
+    const serializedData = localStorage.getItem(key);
+
+    if (serializedData) {
+      // Deserializza i dati prima di utilizzarli
+      return JSON.parse(serializedData);
+    }
+
+    return null;
+  }
+
 
 
 }

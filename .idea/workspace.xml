@@ -4,11 +4,63 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="aggiunte">
+    <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="toolbox">
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/categoria-radio/categoria-radio.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/eventi-box/eventi-box.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/eventi-box/eventi-box.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/eventi-box/eventi-box.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/eventi-list-box/eventi-list-box.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/eventi-list-box/eventi-list-box.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/eventi-list-box/eventi-list-box.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/home.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/home.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/home.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/mappa/mappa.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/mappa/mappa.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/mappa/mappa.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/mappa/mappa.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/slider-date/slider-date.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/slider-date/slider-date.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/slider-date/slider-date.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Home/home/slider-date/slider-date.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Init/init/init.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Init/init/init.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Init/init/init.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/Init/init/init.component.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_localServices/data-services.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_localServices/data-services.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_localServices/eventi.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_localServices/eventi.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/api/v1/Evento/evento.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/api/v1/Evento/evento.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/programServices/init.service.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/_services/programServices/init.service.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/test/Users/pasquale/WebstormProjects/EventiFrontEnd/src/app/aggregati-page/aggregati-page.component.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/test/Users/pasquale/WebstormProjects/EventiFrontEnd/src/app/aggregati-page/aggregati-page.component.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/test/Users/pasquale/WebstormProjects/EventiFrontEnd/src/app/aggregati-page/aggregati-page.component.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/test/Users/pasquale/WebstormProjects/EventiFrontEnd/src/app/aggregati-page/aggregati-page.component.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/CategoriaElement/categoria-radio/categoria-radio.component.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Home/home/categoria-radio/categoria-radio.component.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/CategoriaElement/categoria-radio/categoria-radio.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/CategoriaElement/categoria-radio/categoria-radio.component.spec.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Home/home/categoria-radio/categoria-radio.component.spec.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/CategoriaElement/categoria-radio/categoria-radio.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Home/home/categoria-radio/categoria-radio.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/PagesComponent/Access/login-page/login-page.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/PagesComponent/Access/login-page/login-page.component.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/PagesComponent/Access/login/login.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/PagesComponent/Access/login/login.component.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/PagesComponent/Access/login/login.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/PagesComponent/Access/login/login.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/PagesComponent/CercaEvento/cerca-evento/cerca-evento.component.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Home/home/eventi-box/eventi-box.component.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/PagesComponent/CercaEvento/cerca-evento/cerca-evento.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/PagesComponent/CercaEvento/cerca-evento/cerca-evento.component.spec.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/PagesComponent/CercaEvento/cerca-evento/cerca-evento.component.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/PagesComponent/NotFound/page-not-found/page-not-found.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/PagesComponent/NotFound/page-not-found/page-not-found.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/_services/programServices/application.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/_services/programServices/application.service.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/app-routing.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app-routing.module.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/basicComponent/Menu/toolbox/toolbox.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/basicComponent/Menu/toolbox/toolbox.component.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/basicComponent/Menu/toolbox/toolbox.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/basicComponent/Menu/toolbox/toolbox.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/app.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.component.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/app.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/app.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.module.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/test/home/home.component.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Home/home/eventi-list-box/eventi-list-box.component.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/test/home/home.component.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/test/home/home.component.spec.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/Home/home/home.component.spec.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/test/home/home.component.ts" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/test/test-main-page/test-main-page.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/test/test-main-page/test-main-page.component.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/test/test-main-page/test-main-page.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/test/test-main-page/test-main-page.component.ts" afterDir="false" />
     </list>
@@ -60,37 +112,40 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_ADD_EXTERNAL_FILES": "true",
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "WebServerToolWindowFactoryState": "false",
-    "js.last.introduce.type": "LET",
-    "last_opened_file_path": "/Users/pasqualemaggio/WebstormProjects/EventiFrontEnd",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "run.code.analysis.last.selected.profile": "pProject Default",
-    "settings.editor.selected.configurable": "inlay.hints",
-    "ts.external.directory.path": "/Users/pasquale/WebstormProjects/EventiFrontEnd/node_modules/typescript/lib",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;js.last.introduce.type&quot;: &quot;LET&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/pasqualemaggio/WebstormProjects/EventiFrontEnd&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;inlay.hints&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Users/pasquale/WebstormProjects/EventiFrontEnd/node_modules/typescript/lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/src/app/_services/import" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/app/Home/home" />
+      <recent name="$PROJECT_DIR$/src/app/Home/" />
+      <recent name="$PROJECT_DIR$/src/app/" />
+      <recent name="$PROJECT_DIR$/src/app/PagesComponent" />
       <recent name="$PROJECT_DIR$/src/app/userForm" />
-      <recent name="$PROJECT_DIR$/src/app/test" />
-      <recent name="$PROJECT_DIR$/src/app" />
-      <recent name="$PROJECT_DIR$/src/app/_services" />
-      <recent name="$PROJECT_DIR$/src/app/old" />
+    </key>
+    <key name="es6.move.members.recent.items">
+      <recent name="$PROJECT_DIR$/src/app/_localServices/eventi.service.ts" />
     </key>
   </component>
   <component name="RunManager" selected="npm.Angular CLI Server">
@@ -149,7 +204,8 @@
       <workItem from="1685882074510" duration="8101000" />
       <workItem from="1685891902062" duration="18980000" />
       <workItem from="1685951408882" duration="852000" />
-      <workItem from="1685976866992" duration="5818000" />
+      <workItem from="1685976866992" duration="6463000" />
+      <workItem from="1685985121847" duration="32238000" />
     </task>
     <task id="LOCAL-00001" summary="creazione del modulo eventi">
       <created>1683367203652</created>
@@ -249,11 +305,29 @@
       <option name="project" value="LOCAL" />
       <updated>1685983574305</updated>
     </task>
-    <option name="localTasksCounter" value="15" />
+    <task id="LOCAL-00015" summary="toolbox">
+      <created>1685984487725</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1685984487725</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.History.Properties">
+    <option name="COLUMN_ID_ORDER">
+      <list>
+        <option value="Default.Root" />
+        <option value="Default.Author" />
+        <option value="Default.Date" />
+        <option value="Default.Subject" />
+        <option value="Space.CommitStatus" />
+      </list>
+    </option>
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="RECENT_FILTERS">
@@ -305,7 +379,8 @@
     <MESSAGE value="parcheggi" />
     <MESSAGE value="lista recensione" />
     <MESSAGE value="aggiunte" />
-    <option name="LAST_COMMIT_MESSAGE" value="aggiunte" />
+    <MESSAGE value="toolbox" />
+    <option name="LAST_COMMIT_MESSAGE" value="toolbox" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -331,10 +406,10 @@
           <option name="timeStamp" value="7" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="javascript">
-          <url>file://$PROJECT_DIR$/src/app/basicComponent/Menu/toolbox/toolbox.component.ts</url>
-          <line>20</line>
+          <url>file://$PROJECT_DIR$/src/app/app.component.ts</url>
+          <line>24</line>
           <properties lambdaOrdinal="-1" />
-          <option name="timeStamp" value="8" />
+          <option name="timeStamp" value="9" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

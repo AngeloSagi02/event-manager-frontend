@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import {HomeComponent} from "../../../test/home/home.component";
+import {HomeComponent} from "../../../Home/home/home.component";
 
 @Component({
   selector: 'app-page-not-found',

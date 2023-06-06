@@ -1,0 +1,12 @@
+
+<!-- todo angelo aggiustare dimensioni date -->
+<p>{{data1}}<----->{{data2}}</p>
+<div>
+    <mat-slider min="0" max="365"  discrete>
+        <input [(value)]="input1"
+               (valueChange)="cambioValore()"
+               value="0"
+               matSliderStartThumb>
+        <input [(value)]="input2" (valueChange)="cambioValore()" matSliderEndThumb>
+    </mat-slider>
+</div>

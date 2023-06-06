@@ -10,7 +10,7 @@ import {MatNativeDateModule, MatOptionModule} from "@angular/material/core";
 import {MatSelectModule} from "@angular/material/select";
 import {MatButtonModule} from "@angular/material/button";
 import {LoginPageComponent} from "./PagesComponent/Access/login-page/login-page.component";
-import {HomeComponent} from "./test/home/home.component";
+import {HomeComponent} from "./Home/home/home.component";
 import {LoginComponent} from "./PagesComponent/Access/login/login.component";
 import {MatGridListModule} from "@angular/material/grid-list";
 import {MatIconModule} from '@angular/material/icon';
@@ -28,8 +28,7 @@ import {MatDialogModule} from "@angular/material/dialog";
 import { PageNotFoundComponent } from './PagesComponent/NotFound/page-not-found/page-not-found.component';
 import { HeaderComponent } from './PagesComponent/HeaderFooter/header/header.component';
 import { FooterComponent } from './PagesComponent/HeaderFooter/footer/footer.component';
-import { CercaEventoComponent } from './PagesComponent/CercaEvento/cerca-evento/cerca-evento.component';
-import { CategoriaRadioComponent } from './CategoriaElement/categoria-radio/categoria-radio.component';
+import { CategoriaRadioComponent } from './Home/home/categoria-radio/categoria-radio.component';
 import { LoginAdminPageComponent } from './PagesComponent/Access/login-admin-page/login-admin-page.component';
 import { ParcheggioFormNewComponent } from './userForm/Parcheggi/parcheggio-form-New/parcheggio-form-new.component';
 import { MappaGoogleComponent } from './basicComponent/mappa-google/mappa-google.component';
@@ -55,9 +54,15 @@ import { ProgrammaEventoListComponent } from './userForm/ProgrammaEvento/program
 import { ToolboxComponent } from './basicComponent/Menu/toolbox/toolbox.component';
 import {MatToolbarModule} from "@angular/material/toolbar";
 import { TestMainPageComponent } from './test/test-main-page/test-main-page.component';
-import {MatMenuModule} from "@angular/material/menu";
 import {MatFormFieldModule} from "@angular/material/form-field";
 import {MatDatepickerModule} from "@angular/material/datepicker";
+import { AggregatiPageComponent } from './test/Users/pasquale/WebstormProjects/EventiFrontEnd/src/app/aggregati-page/aggregati-page.component';
+import { SliderDateComponent } from './Home/home/slider-date/slider-date.component';
+import { EventiBoxComponent } from './Home/home/eventi-box/eventi-box.component';
+import { EventiListBoxComponent } from './Home/home/eventi-list-box/eventi-list-box.component';
+import { MappaComponent } from './Home/home/mappa/mappa.component';
+import {MatCardModule} from "@angular/material/card";
+import { InitComponent } from './Init/init/init.component';
 
 
 @NgModule({
@@ -65,7 +70,6 @@ import {MatDatepickerModule} from "@angular/material/datepicker";
       AppComponent,
       HomeComponent,
     LoginPageComponent,
-    LoginComponent,
     LoginComponent,
     RegistrationComponent,
       DeleteButtonComponent,
@@ -75,7 +79,6 @@ import {MatDatepickerModule} from "@angular/material/datepicker";
       PageNotFoundComponent,
       HeaderComponent,
       FooterComponent,
-      CercaEventoComponent,
       CategoriaRadioComponent,
       LoginAdminPageComponent,
       ParcheggioFormNewComponent,
@@ -98,6 +101,12 @@ import {MatDatepickerModule} from "@angular/material/datepicker";
       ProgrammaEventoListComponent,
       ToolboxComponent,
       TestMainPageComponent,
+      AggregatiPageComponent,
+      SliderDateComponent,
+      EventiBoxComponent,
+      EventiListBoxComponent,
+      MappaComponent,
+      InitComponent,
 
   ],
     imports: [
@@ -125,7 +134,8 @@ import {MatDatepickerModule} from "@angular/material/datepicker";
         GoogleMapsModule,
         MatSliderModule,
         MatStepperModule,
-        MatToolbarModule
+        MatToolbarModule,
+        MatCardModule
 
     ],
   providers: [

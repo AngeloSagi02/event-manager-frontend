@@ -1,2 +1,6 @@
+<div *ngIf="!loginValid">
+    <app-login-page></app-login-page>
+</div>
+<div *ngIf="loginValid">
 <router-outlet></router-outlet>
-
+</div>

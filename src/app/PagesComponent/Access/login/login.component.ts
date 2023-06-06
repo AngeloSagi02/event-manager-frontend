@@ -20,6 +20,7 @@ export class LoginComponent {
     ngAfterViewInit() {
         this.elementRef.nativeElement.ownerDocument
             .body.style.backgroundColor = '#4EC353';
+
     }
 
   loginAccess: FormGroup = new FormGroup(
@@ -42,16 +43,19 @@ export class LoginComponent {
                 this.appl.setAutenticazione(this.loginAccess.value.email,
                     this.loginAccess.value.password);
                 this.appl.setIdUtente(value.id);
-                this.router.navigate(["/cercaEvento"]);
+                this.appl.setValidAccess();
+                this.router.navigate(["/home"]).then(()=>{
+                    window.location.reload();
+                });
+
             },
 
             error => {
                 // se i dati sono sbagliati
                 this.erroreLogin = "i dati di accesso non sono corretti";
-console.log(this.loginAccess);
+                console.log(this.loginAccess);
                 console.log(error);
             })
-        // todo accedi
     }
 
     registratiClick() {
