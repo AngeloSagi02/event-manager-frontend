@@ -54,8 +54,8 @@ export class UtenteService extends ABSapiService{
   }
 
   // todo verificare
-  public inviaDatiAccesso(loginData : LoginIn) : Observable<LoginOut>{
-    return this.http.post<LoginOut>(this.endPoint, loginData);
+  public inviaDatiAccesso(loginData : LoginIn) : Observable<User>{
+    return this.http.post<User>(this.endPoint, loginData);
   }
 
   public isAdmin(loginOut : LoginOut) : boolean{

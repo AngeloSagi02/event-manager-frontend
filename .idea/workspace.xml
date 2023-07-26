@@ -4,30 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="modifiche">
-      <change afterPath="$PROJECT_DIR$/src/app/_localServices/uri/back-end-uri-repository.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_localServices/uri/eventi-uri.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_localServices/uri/http/Eventi/deleta-eventi.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_localServices/uri/http/Eventi/get-eventi.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_localServices/uri/http/Eventi/modifica-eventi.service.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_localServices/uri/http/Eventi/modifica-eventi.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_localServices/uri/http/Eventi/salva-eventi.service.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/_localServices/uri/http/Eventi/salva-eventi.service.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/userForm/Evento/evento-new/evento-new.component.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/userForm/Evento/evento-new/evento-new.component.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/userForm/Evento/evento-new/evento-new.component.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/userForm/Evento/evento-new/evento-new.component.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/userForm/Evento/evento-page/evento-page.component.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/userForm/Evento/evento-page/evento-page.component.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/userForm/Evento/evento-page/evento-page.component.spec.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/app/userForm/Evento/evento-page/evento-page.component.ts" afterDir="false" />
+    <list default="true" id="a8875132-8917-4eb2-af27-24396cea04a3" name="Changes" comment="aggiunte">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_localServices/data-services.service.spec.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/_localServices/uri/http/Eventi/deleta-eventi.service.spec.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_localServices/eventi.service.spec.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/_localServices/uri/http/Eventi/get-eventi.service.spec.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/_localServices/eventi.service.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/_localServices/eventi.service.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/app-routing.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app-routing.module.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app/app.module.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/app.module.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/app/basicComponent/Menu/toolbox/toolbox.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/basicComponent/Menu/toolbox/toolbox.component.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/basicComponent/Menu/toolbox/toolbox.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/basicComponent/Menu/toolbox/toolbox.component.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/test/test-main-page/test-main-page.component.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/test/test-main-page/test-main-page.component.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/app/test/test-main-page/test-main-page.component.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/app/test/test-main-page/test-main-page.component.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -103,14 +86,11 @@
       <recent name="$PROJECT_DIR$/src/app/_services/import" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/src/app/_localServices/uri" />
-      <recent name="$PROJECT_DIR$/src/app/_localServices" />
-      <recent name="$PROJECT_DIR$/src/app/Home/home" />
-      <recent name="$PROJECT_DIR$/src/app/Home/" />
-      <recent name="$PROJECT_DIR$/src/app/" />
-    </key>
-    <key name="es6.move.members.recent.items">
-      <recent name="$PROJECT_DIR$/src/app/_localServices/eventi.service.ts" />
+      <recent name="$PROJECT_DIR$/src/app/userForm" />
+      <recent name="$PROJECT_DIR$/src/app/test" />
+      <recent name="$PROJECT_DIR$/src/app" />
+      <recent name="$PROJECT_DIR$/src/app/_services" />
+      <recent name="$PROJECT_DIR$/src/app/old" />
     </key>
   </component>
   <component name="RunManager" selected="npm.Angular CLI Server">
@@ -169,8 +149,7 @@
       <workItem from="1685882074510" duration="8101000" />
       <workItem from="1685891902062" duration="18980000" />
       <workItem from="1685951408882" duration="852000" />
-      <workItem from="1685976866992" duration="6463000" />
-      <workItem from="1685985121847" duration="42251000" />
+      <workItem from="1685976866992" duration="5818000" />
     </task>
     <task id="LOCAL-00001" summary="creazione del modulo eventi">
       <created>1683367203652</created>
@@ -270,21 +249,7 @@
       <option name="project" value="LOCAL" />
       <updated>1685983574305</updated>
     </task>
-    <task id="LOCAL-00015" summary="toolbox">
-      <created>1685984487725</created>
-      <option name="number" value="00015" />
-      <option name="presentableId" value="LOCAL-00015" />
-      <option name="project" value="LOCAL" />
-      <updated>1685984487725</updated>
-    </task>
-    <task id="LOCAL-00016" summary="modifiche">
-      <created>1686028097643</created>
-      <option name="number" value="00016" />
-      <option name="presentableId" value="LOCAL-00016" />
-      <option name="project" value="LOCAL" />
-      <updated>1686028097644</updated>
-    </task>
-    <option name="localTasksCounter" value="17" />
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -345,14 +310,13 @@
     <MESSAGE value="creazione dei vari moduli" />
     <MESSAGE value="modulo programma" />
     <MESSAGE value="auth" />
+    <MESSAGE value="modifiche" />
     <MESSAGE value="x angelo" />
     <MESSAGE value="form parcheggio" />
     <MESSAGE value="parcheggi" />
     <MESSAGE value="lista recensione" />
     <MESSAGE value="aggiunte" />
-    <MESSAGE value="toolbox" />
-    <MESSAGE value="modifiche" />
-    <option name="LAST_COMMIT_MESSAGE" value="modifiche" />
+    <option name="LAST_COMMIT_MESSAGE" value="aggiunte" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -378,10 +342,10 @@
           <option name="timeStamp" value="7" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="javascript">
-          <url>file://$PROJECT_DIR$/src/app/app.component.ts</url>
-          <line>24</line>
+          <url>file://$PROJECT_DIR$/src/app/basicComponent/Menu/toolbox/toolbox.component.ts</url>
+          <line>20</line>
           <properties lambdaOrdinal="-1" />
-          <option name="timeStamp" value="9" />
+          <option name="timeStamp" value="8" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

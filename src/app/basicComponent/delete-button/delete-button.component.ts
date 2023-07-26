@@ -16,15 +16,16 @@ export class DeleteButtonComponent {
 
  @Input() deleteObserver : Observable<any> | undefined;
 
-  constructor(public dialog : MatDialog) {
+  constructor(public dialog : MatDialog,
+              private http : HttpClient) {
     this.textButton = "Cancella"
   }
 
 
 
   onClick() {
-    this.deleteObserver ?
-        this.deleteObserver.subscribe(
+
+        this.http.get<Object>("http://localhost:8080/ciao").subscribe(
             value => {
                 this.deleteSucces.emit(value);
             },
@@ -32,7 +33,7 @@ export class DeleteButtonComponent {
                 this.openErrorDialog(error);
                 this.deleteUnsuccess.emit(error);
             }
-        ) :  null ;
+        )
   }
 
     openErrorDialog(error :HttpErrorResponse) {
